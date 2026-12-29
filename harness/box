@@ -1,0 +1,28 @@
+#!/usr/bin/env bash
+# box install NAME CMD...   own network namespace, loopback only. One door: index_only.py outside, a unix socket, which opens connections to pypi.org and files.pythonhosted.org alone and logs
+#                           every request to $OUT/NAME/ways-out.tsv. Writes only env/NAME (or env/$ENVNAME, shared by rows of one library) and the download cache. Private home and /tmp.
+# box run NAME CMD...       no network at all (own network namespace, loopback only): env/NAME read-only, data/pilot/NAME writable.
+# Third-party code sees a read-only system and nothing of the user's home.
+set -euo pipefail
+here=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd); root=$(dirname "$here"); mode=$1; name=$2; shift 2
+py=${PYROOT:-$HOME/.local/share/uv/python/cpython-3.12-linux-x86_64-gnu}; uv=$(command -v uv); node=$(dirname "$(dirname "$(readlink -f "$(command -v node)")")")
+env=${ENVNAME:-$name}; mkdir -p "$root/env/$env" "$root/cache/uv-closed" "$root/cache/tmp" "${OUT:-$root/data/pilot}/$name"
+a=(--unshare-all --die-with-parent --new-session --clearenv --ro-bind /usr /usr --symlink usr/lib /lib --symlink usr/lib /lib64 --symlink usr/bin /bin --symlink usr/bin /sbin
+   --proc /proc --dev /dev --tmpfs /tmp --dir /etc --ro-bind "$here/etc/passwd" /etc/passwd --ro-bind "$here/etc/hosts" /etc/hosts --ro-bind "$here/etc/nsswitch.conf" /etc/nsswitch.conf
+   --ro-bind /etc/ssl /etc/ssl --ro-bind /etc/ca-certificates /etc/ca-certificates --ro-bind "$py" /opt/py --ro-bind "$uv" /opt/uv --ro-bind "$node" /opt/node
+   --tmpfs /home --dir /home/u --setenv HOME /home/u --setenv LANG C.UTF-8 --setenv TERM dumb --dir /lab --chdir /lab
+   --ro-bind "$here" /lab/harness --setenv PATH /lab/env/bin:/opt/node/bin:/usr/bin)
+case $mode in
+install) door=$(mktemp -d "$XDG_RUNTIME_DIR/door.XXXXXX")   # not in a place that the box can write
+   a+=(--ro-bind "$door" /lab/door --bind "$root/env/$env" /lab/env --bind "$root/cache/uv-closed" /lab/cache/uv-closed --bind "$root/cache/tmp" /lab/cache/tmp
+   --setenv UV_CACHE_DIR /lab/cache/uv-closed --setenv UV_PYTHON_DOWNLOADS never --setenv TMPDIR /lab/cache/tmp --setenv UV_LINK_MODE copy --setenv UV_NO_PROGRESS 1) ;;
+run) a+=(--ro-bind "$root/env/$env" /lab/env --bind "${OUT:-$root/data/pilot}/$name" /lab/out) ;;
+*) echo "install or run" >&2; exit 2 ;;
+esac
+if [ "$mode" = run ]; then
+  # Two steps. Outside: uid 0 of an own user namespace that maps to the plain user, to open ports 53 and 443 in this run's own network namespace (loopback only).
+  # Inside: the harness and the library as a plain user without any capability.
+  a+=(--uid 0 --gid 0 --cap-add ALL --ro-bind "$here/etc/resolv.conf" /etc/resolv.conf)
+  exec bwrap "${a[@]}" -- /usr/bin/bash -c 'echo 53 > /proc/sys/net/ipv4/ip_unprivileged_port_start && exec bwrap --unshare-user --uid 1000 --gid 1000 --cap-drop ALL --die-with-parent --dev-bind / / --chdir /lab -- "$@"' run "$@"
+fi
+exec /usr/bin/python3 -I "$here/index_only.py" out "$door/s" "${OUT:-$root/data/pilot}/$name/ways-out.tsv" bwrap "${a[@]}" -- /usr/bin/python3 -I /lab/harness/index_only.py in /lab/door/s "$@"

@@ -1,0 +1,9 @@
+# made by ./rebuild and by the kit
+/out/
+/env/
+/page/work/
+__pycache__/
+paper-kit/.venv/
+paper-kit/.tools/
+paper-kit/.work/
+paper-kit/out/

@@ -1,0 +1,7 @@
+openai	https://developers.openai.com/api/docs/deprecations.md	2026-12-27T10:38:08Z	d9477b42ab042273cd0858d244334b8bbff9ad12f014c39b851a16bd45346573	72825
+anthropic	https://platform.claude.com/docs/en/about-claude/model-deprecations.md	2026-12-27T10:38:08Z	4a5b122a9ea5b3587fa1dd1af34bdeb5ef9741c3aa0aaa10249f3fd7bfcd53b3	14890
+google	https://ai.google.dev/gemini-api/docs/deprecations.md.txt	2026-12-27T10:38:10Z	0732d1dec76fa5ab8d81f130d71249c8fe61ac6932c09becc1700a19944f1d17	28076
+google-changelog	https://ai.google.dev/gemini-api/docs/changelog.md.txt	2026-12-27T10:38:13Z	5c9741ca240d1b8fac160afef57e94edf4342760cbb11f14fd23e26d283d7d6c	93237
+google-models	https://ai.google.dev/gemini-api/docs/models.md.txt	2026-12-27T10:38:16Z	3e775dc00a6f88917416b356a71a3decb0cd1a6daec4ff7a0ea553ebaf33015d	30643
+cohere	https://docs.cohere.com/docs/deprecations.md	2026-12-27T10:38:16Z	56e4cf19c5b886be2e6a75b730955eabe55f5417161652f9fc8083152de2505b	8166
+mistral	https://docs.mistral.ai/models.md	2026-12-27T10:38:17Z	6ae353d077b9a2812f702d94fa2a3afe71b2174499b5e2ca5762e30812374ce6	36189

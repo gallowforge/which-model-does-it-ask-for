@@ -1,0 +1,330 @@
+group	rank	package	version	uploaded	provider_sdk	extras_installed
+B	276	transformers	5.27.1	2026-12-11	openai	deepspeed-testing,serving
+A	294	litellm	1.115.1	2026-12-25	openai	-
+B	315	langsmith	0.18.3	2026-12-23	google-genai,openai	gemini-live,openai-realtime
+B	330	databricks-sdk	0.180.0	2026-12-22	openai	openai
+A	334	google-cloud-aiplatform	2.13.0	2026-12-15	google-genai	-
+B	351	fastmcp-slim	4.2.11	2026-12-22	anthropic,google-genai,openai	anthropic,gemini,openai
+out: only in an extra for maintainers	482	posthog	8.20.1	2026-12-21		-
+A	498	langchain-openai	1.8.11	2026-12-17	openai	-
+B	571	strands-agents	1.71.0	2026-12-23	anthropic,google-genai,litellm,mistralai,openai	all,anthropic,bidi-all,bidi-google,bidi-openai-live,gemini,litellm,mistral,openai,sagemaker
+B	580	pydantic-ai-slim	2.84.0	2026-12-23	anthropic,cohere,google-genai,mistralai,openai	anthropic,bedrock-mantle,cerebras,claude-agent,cohere,crusoe,elevenlabs-realtime,google,google-realtime,mistral,openai,openai-realtime,openrouter,snowflake,xai-realtime,zai
+B	628	langchain-google-vertexai	3.3.0	2026-11-13	anthropic	anthropic
+A	738	langchain-anthropic	1.9.3	2026-12-22	anthropic	-
+A	856	openai-agents	0.30.0	2026-12-24	openai	-
+A	857	langchain-google-genai	4.6.1	2026-12-21	google-genai	-
+B	1014	swebench	5.0.2	2026-08-18	anthropic,openai	datasets,inference
+A	1050	mini-swe-agent	3.1.0	2026-12-18	litellm,openai	-
+out: only in an extra for maintainers	1188	openinference-instrumentation	0.1.86	2026-12-11		-
+A	1216	google-adk	2.17.1	2026-12-17	google-genai	-
+A	1220	harbor-rewardkit	0.2.4	2026-11-01	litellm	-
+B	1229	gepa	0.1.4	2026-07-15	litellm	confidence,full
+B	1246	langchain-aws	1.10.4	2026-12-16	anthropic,openai	anthropic,openai
+A	1266	instructor	1.18.0	2026-11-26	openai	-
+A	1316	harbor	0.31.0	2026-12-21	litellm	-
+A	1452	browser-use	1.0.12	2026-12-08	google-genai	-
+A	1473	azure-ai-projects	2.12.1	2026-12-16	openai	-
+A	1569	exa-py	2.31.0	2026-12-18	openai	-
+B	1589	presidio-analyzer	2.2.366	2026-10-27	openai	langextract
+B	1607	dspy	3.5.1	2026-12-18	anthropic,litellm,openai	anthropic,litellm,openai
+B	1654	databricks-labs-dqx	0.17.2	2026-11-06	litellm	llm
+B	1670	lancedb	0.42.1	2026-11-30	cohere,google-genai,openai	embeddings
+B	1749	speechrecognition	3.19.0	2026-12-25	cohere,openai	cohere-api,openai
+B	1821	ultralytics	8.4.261	2026-12-26	openai	llm
+A	1844	livekit-agents	1.9.7	2026-12-22	openai	-
+B	1936	banks	2.5.1	2026-09-10	litellm	all
+B	1952	autoevals	0.6.2	2026-12-13	litellm	litellm
+B	1969	portkey-ai	2.3.4	2026-07-23	google-genai	adk
+A	2071	renderers	0.4.1	2026-12-21	openai	-
+out: only in an extra for maintainers	2119	opentelemetry-instrumentation-openai	0.64.2	2026-12-22		-
+out: only in an extra for maintainers	2162	opentelemetry-instrumentation-anthropic	0.64.2	2026-12-22		-
+A	2192	apache-airflow-providers-google	23.2.0	2026-12-23	google-genai	-
+A	2230	openhands-sdk	1.73.1	2026-12-18	litellm	-
+A	2232	tom-swe	1.0.3	2025-11-26	litellm	-
+out: only in an extra for maintainers	2245	inspect-ai	0.3.298	2026-12-16		-
+B	2281	dagster-dg-cli	1.13.35	2026-12-18	anthropic	ai
+B	2296	apache-beam	2.79.0	2026-12-23	openai	vllm
+A	2357	deepeval	4.3.7	2026-12-01	openai	-
+out: only in an extra for maintainers	2402	openinference-instrumentation-openai	0.1.81	2026-12-17		-
+A	2410	vllm	0.36.0	2026-12-25	anthropic,openai	-
+B	2415	pyod	3.6.10	2026-12-17	openai	all,openai
+out: only in an extra for maintainers	2543	opentelemetry-instrumentation-openai-v2	2.4b0	2026-05-01		-
+B	2545	opentelemetry-instrumentation-bedrock	0.64.2	2026-12-22	anthropic	enrichment
+out: only in an extra for maintainers	2558	opentelemetry-instrumentation-google-generativeai	0.64.2	2026-12-22		-
+out: only in an extra for maintainers	2598	opentelemetry-instrumentation-cohere	0.64.2	2026-12-22		-
+A	2650	livekit-plugins-openai	1.9.7	2026-12-22	openai	-
+out: only in an extra for maintainers	2655	opentelemetry-instrumentation-mistralai	0.64.2	2026-12-22		-
+A	2660	verifiers	0.5.2	2026-12-21	anthropic,openai	-
+A	2693	llama-index-embeddings-openai	0.8.0	2026-11-14	openai	-
+A	2720	opik	2.5.16	2026-12-24	openai	-
+B	2740	agno	3.3.6	2026-12-23	anthropic,cohere,google-genai,litellm,mistralai,openai	anthropic,cohere,demo,google,litellm,mistral,openai,openai-decisions
+A	2783	crewai	1.15.54	2026-12-19	openai	-
+B	2939	graphifyy	0.9.134	2026-12-26	anthropic,openai	all,anthropic,gemini,kimi,ollama,openai
+A	2951	llama-index-llms-openai	0.9.1	2026-12-02	openai	-
+B	2965	redisvl	0.35.0	2026-12-15	cohere,google-genai,mistralai,openai	all,cohere,google-genai,mistralai,openai
+A	2970	mem0ai	2.2.1	2026-09-25	openai	-
+A	2990	composio	0.37.0	2026-12-17	openai	-
+out: only in an extra for maintainers	3132	opentelemetry-instrumentation-google-genai	1.4b0	2026-12-16		-
+out: only in an extra for maintainers	3133	posthoganalytics	8.20.1	2026-12-21		-
+B	3429	dashscope	2.1.8	2026-12-25	anthropic,openai	acli-all,acli-anthropic,acli-openai,expert-all,expert-anthropic,expert-openai
+A	3432	pipecat-ai	1.19.0	2026-12-18	openai	-
+B	3467	deep-translator	1.11.4	2023-06-28	openai	ai
+out: only in an extra for maintainers	3593	openinference-instrumentation-anthropic	3.4.3	2026-12-17		-
+B	3632	kedro-datasets	10.0.0	2026-11-03	litellm,openai	experimental-test,langfuse,opik
+out: only in an extra for maintainers	3638	opentelemetry-instrumentation-litellm	0.64.2	2026-12-22		-
+B	3728	rl-rock	1.12.0	2026-11-26	openai	model-service
+A	3731	agent-framework-openai	1.19.1	2026-12-18	openai	-
+A	3747	open-webui	0.14.3	2026-12-18	anthropic,openai	-
+B	3803	torch-geometric	2.8.1	2026-10-12	openai	rag
+A	3847	livekit-plugins-google	1.9.7	2026-12-22	google-genai	-
+B	3868	outlines	1.3.3	2026-08-06	anthropic,google-genai,mistralai,openai	anthropic,gemini,mistral,openai,sglang,vllm
+A	3936	mistral-vibe	3.2.9	2026-12-23	mistralai	-
+B	3948	chonkie	1.7.0	2026-07-07	cohere,google-genai,litellm,mistralai,openai	azure-openai,cohere,gemini,genie,litellm,mistral,openai
+A	3963	ragas	0.4.4	2026-11-14	openai	-
+B	4082	paddlex	3.8.0	2026-12-02	openai	base,genai-client,ie,trans
+A	4094	langchain-litellm	0.12.0	2026-11-29	litellm	-
+B	4096	lm-eval	0.4.13	2026-08-31	litellm	litellm
+out: only in an extra for maintainers	4234	openinference-instrumentation-google-genai	1.7.3	2026-12-17		-
+A	4279	stirrup	0.2.2	2026-11-20	openai	-
+out: only in an extra for maintainers	4324	chainlit	2.12.0	2026-08-25		-
+B	4327	csp-toolkit	0.9.0	2026-09-19	anthropic	ai
+out: only in an extra for maintainers	4383	openinference-instrumentation-agno	1.2.9	2026-12-17		-
+A	4599	graphiti-core	1.0.1	2026-12-17	openai	-
+A	4620	unclecode-litellm	1.81.13	2026-03-24	openai	-
+A	4664	livekit-plugins-anthropic	1.9.7	2026-12-22	anthropic	-
+B	4673	codewords-client	0.4.11	2026-09-01	anthropic,litellm,openai	agent,all,anthropic,openai
+out: only in an extra for maintainers	4711	inspect-swe	0.3.6	2026-12-15		-
+B	4766	evidently	0.7.23	2026-09-11	litellm,openai	llm
+B	4791	dapr	1.19.1	2026-12-14	openai	all,rag
+A	4816	langchain-fireworks	1.8.3	2026-12-21	openai	-
+out: only in an extra for maintainers	4817	arize-phoenix-evals	5.1.2	2026-12-18		-
+A	4832	langchain-cohere	0.6.0	2026-06-01	cohere	-
+B	4843	airbyte-cdk	7.53.0	2026-12-21	cohere,openai	vector-db-based
+B	4914	truthound	3.3.4	2026-11-05	openai	ai,all
+A	4980	haystack-ai	3.6.0	2026-12-10	openai	-
+out: only in an extra for maintainers	5005	megatron-core	0.21.0	2026-12-17		-
+A	5023	mistralai-workflows	4.4.0	2026-12-22	mistralai	-
+B	5031	smolagents	1.26.2	2026-12-24	litellm,openai	litellm,openai
+B	5034	weave	0.54.1	2026-11-05	anthropic,cohere,google-genai,litellm,mistralai,openai	anthropic,cohere,crewai,google-genai,instructor,langchain,litellm,llamaindex,mistral,openai,scorers,smolagents
+A	5171	langchain-azure-ai	1.4.3	2026-12-10	anthropic	-
+B	5228	inspect-evals	0.30.0	2026-11-23	google-genai,openai	b3,gdm-capabilities
+A	5304	llm	0.38	2026-11-17	openai	-
+B	5378	mteb	2.28.18	2026-12-26	cohere,google-genai,openai	cohere,google-genai,openai
+A	5439	google-antigravity	0.1.24	2026-11-19	google-genai	-
+A	5544	arize-phoenix	23.3.0	2026-12-23	anthropic,google-genai	-
+A	5663	openhands-agent-server	1.73.1	2026-12-18	openai	-
+A	5680	mistralai-workflows-plugins-mistralai	4.3.1	2026-12-21	mistralai	-
+A	5724	databricks-langchain	0.23.0	2026-11-19	openai	-
+A	5800	sglang	1.0.1	2026-12-19	anthropic,openai	-
+B	5802	zernio-sdk	1.6.474	2026-12-26	anthropic,openai	ai,all,anthropic
+A	5838	google-cloud-agentplatform	2.13.0	2026-12-15	google-genai	-
+out: only in an extra for maintainers	5859	inspect-scout	0.7.2	2026-12-16		-
+B	5887	daft	0.7.26	2026-10-06	google-genai,openai	google,openai
+A	5952	mistralai-vibe-sdk	0.14.6	2026-11-06	mistralai	-
+B	5976	mistralai-otel-observability	0.6.1	2026-12-10	mistralai	mistral
+A	5987	langextract	1.7.3	2026-12-22	google-genai	-
+B	6047	tinker-cookbook	0.9.0	2026-12-24	google-genai,litellm,openai	all,litellm,vector-search,verifiers
+B	6056	late-sdk	1.6.474	2026-12-26	anthropic,openai	ai,all,anthropic
+A	6096	openai-guardrails	0.3.6	2026-10-26	openai	-
+B	6121	nemoguardrails	0.25.0	2026-11-19	openai	all,server
+B	6127	blaxel	0.4.35	2026-12-18	litellm	googleadk
+B	6153	captum	0.9.0	2026-04-17	openai	optional
+B	6164	langwatch	2.3.0	2026-12-22	litellm	litellm
+A	6192	unitycatalog-openai	0.8.0	2026-12-10	openai	-
+A	6201	cisco-ai-skill-scanner	2.3.4	2026-12-21	anthropic,litellm,openai	-
+A	6219	databricks-openai	0.19.0	2026-11-19	openai	-
+A	6243	openviking	0.6.0	2026-12-24	litellm,openai	-
+A	6271	openai-chatkit	1.6.6	2026-12-02	openai	-
+A	6320	mistralai-vibe-harness	0.1.53	2026-12-22	mistralai	-
+A	6350	agentscope	2.0.13	2026-12-08	anthropic,openai	-
+B	6355	borb	3.1.0	2026-12-24	openai	full,genai
+A	6362	genagent	0.4.1	2025-12-17	anthropic,openai	-
+A	6389	agent-framework-anthropic	1.0.0b261215	2026-12-15	anthropic	-
+A	6445	headroom-ai	0.46.0	2026-12-09	litellm	-
+B	6455	lerobot	0.7.1	2026-12-10	openai	annotations
+A	6500	openlit	1.45.1	2026-12-24	anthropic,openai	-
+A	6528	llama-index-llms-anthropic	0.13.2	2026-12-21	anthropic	-
+out: only in an extra for maintainers	6729	openinference-instrumentation-bedrock	0.1.75	2026-12-17		-
+A	6735	semantic-kernel	1.48.0	2026-12-08	openai	-
+A	6758	chroma-mcp	0.2.6	2025-08-14	cohere,openai	-
+B	6770	autogen-ext	0.7.5	2025-09-30	anthropic,google-genai,openai	anthropic,gemini,openai
+A	6802	mistralai-agents	1.2.1	2026-12-10	mistralai	-
+A	6819	aider-chat	0.86.2	2026-02-12	litellm,openai	-
+B	6831	pyvespa	1.2.13	2026-12-17	openai	notebooks
+B	6867	unstructured-ingest	1.12.11	2026-11-19	google-genai,openai	azure-openai,octoai,openai,vertexai
+A	6898	llama-index-embeddings-google-genai	0.7.0	2026-11-14	google-genai	-
+B	6948	code-review-graph	2.4.0.1	2026-12-15	google-genai	all,google-embeddings
+B	6996	chalkpy	2.172.1	2026-12-22	cohere,openai	all,cohere,openai
+A	7064	llama-index-agent-openai	0.4.12	2025-06-29	openai	-
+B	7111	swesmith	0.0.9	2026-02-27	litellm,openai	all
+out: only in an extra for maintainers	7239	budoux	0.11.0	2026-12-17		-
+B	7240	neo4j-graphrag	1.24.0	2026-11-10	anthropic,cohere,google-genai,litellm,mistralai,openai	anthropic,cohere,google-genai,litellm,mistralai,openai
+A	7250	hermes-agent	0.19.0	2026-07-20	openai	-
+A	7301	mindroom	2026.12.702	2026-12-26	anthropic,google-genai,openai	-
+B	7304	pgmpy	1.1.2	2026-04-30	litellm	optional
+B	7412	django-sql-explorer	5.3.1	2026-09-24	openai	assistant
+B	7415	shiny	1.11.0	2026-12-18	anthropic,openai	add-test
+A	7444	reme-ai	0.4.2.3	2026-11-17	openai	-
+A	7457	semantic-router	1.5.0	2026-12-23	cohere,mistralai,openai	-
+B	7490	fhaviary	0.37.0	2026-09-15	litellm	llm
+A	7619	agentenv-framework	0.9.1719	2026-12-24	litellm	-
+A	7701	fhlmi	1.12.1	2026-12-14	litellm,openai	-
+B	7836	ecologits	0.12.0	2026-11-26	anthropic,cohere,google-genai,litellm,mistralai,openai	anthropic,cohere,google-genai,litellm,mistralai,openai
+A	7875	xinference-client	5.1.0.post1	2026-12-23	openai	-
+B	7942	ag2	1.4.4	2026-12-18	anthropic,google-genai,mistralai,openai	anthropic,gemini,mistral,openai
+A	8066	any-llm-sdk	1.59.3	2026-12-22	anthropic,openai	-
+A	8133	cognee	1.6.19	2026-12-24	litellm,openai	-
+B	8175	npmai-agents	1.0.2	2026-07-07	anthropic,cohere,mistralai,openai	full
+A	8205	agent-framework-devui	1.0.0b261208	2026-12-08	openai	-
+A	8357	sgl-eval	0.1.3	2026-10-14	openai	-
+A	8465	openhands-ai	1.11.0	2026-07-09	anthropic,google-genai,litellm,openai	-
+A	8477	temporalio-openai-agents	2.0.0	2026-11-17	openai	-
+B	8551	pinecone-text	0.11.0	2025-08-11	cohere,openai	cohere,dense,openai
+out: only in an extra for maintainers	8596	optuna-dashboard	0.21.0	2026-09-10		-
+A	8662	traceai-openai	0.1.16	2026-11-20	openai	-
+A	8763	traceai-anthropic	0.1.14	2026-11-12	anthropic	-
+out: only in an extra for maintainers	8791	faker-file	0.19.1	2026-03-09		-
+A	8815	traceai-litellm	0.1.12	2026-11-12	litellm	-
+A	8816	traceai-google-genai	0.1.5	2026-11-20	google-genai	-
+B	8868	pm4py	2.7.23.18	2026-12-21	openai	llm
+B	8900	prompty	2.1.3	2026-12-26	anthropic,openai	all,anthropic,azure,foundry,openai
+A	8953	cisco-ai-mcp-scanner	4.8.9	2026-12-15	litellm	-
+A	9009	toolguard	0.2.21	2026-06-30	litellm	-
+A	9043	llama-index-llms-google-genai	0.12.1	2026-12-01	google-genai	-
+B	9065	use-computer	0.0.46	2026-09-04	anthropic,google-genai,litellm,openai	agents
+A	9138	openenv	1.2.0	2026-12-24	openai	-
+B	9180	sphinx-llm	1.2.0	2026-12-14	openai	gen
+B	9215	ai	0.12.0	2026-12-14	anthropic,openai	anthropic,openai
+A	9221	lightrag-hku	1.5.8	2026-11-23	google-genai	-
+A	9228	langwatch-scenario	2.0.0	2026-12-07	google-genai,litellm,openai	-
+A	9330	azure-ai-evaluation	1.18.12	2026-11-12	openai	-
+B	9404	jcodemunch-mcp	1.108.571	2026-12-26	anthropic,google-generativeai,openai	all,anthropic,bench,gemini,groq,groq-explain,groq-voice,minimax,openai,zhipu
+B	9523	shinychat	0.8.0	2026-12-11	anthropic,google-genai,openai	providers
+out: only in an extra for maintainers	9568	boring-semantic-layer	0.3.19	2026-11-11		-
+A	9664	foundry-local-sdk	2.5.0	2026-11-17	openai	-
+B	9694	markitdown-ocr	0.1.3	2026-12-03	openai	llm
+B	9714	uipath-llm-client	1.24.3	2026-12-21	anthropic,google-genai,litellm,openai	all,anthropic,google,litellm,openai
+B	9725	vanna	2.0.2	2026-02-02	anthropic,google-genai,google-generativeai,mistralai,openai	all,anthropic,azureopenai,gemini,google,mistralai,openai
+A	9749	pageindex	0.8.13	2026-12-15	litellm,openai	-
+A	9825	praisonai	4.12.0	2026-12-25	litellm	-
+B	9895	ouroboros-ai	0.65.9	2026-12-18	anthropic,litellm	all,claude,claude-sdk,litellm
+B	9999	uipath-langchain-client	1.24.4	2026-12-21	anthropic	all,anthropic,bedrock
+A	10045	free-claude-code	6.20.3	2026-12-26	openai	-
+A	10179	model-library	0.1.42	2026-11-20	anthropic,google-genai,mistralai,openai	-
+A	10261	llama-index-postprocessor-cohere-rerank	0.11.0	2026-11-14	cohere	-
+B	10334	datarobot-genai	0.34.5	2026-12-18	anthropic,litellm,openai	core,crewai,dragent,drmcp,eval,langgraph,llamaindex
+B	10415	cocoindex	1.4.1	2026-12-23	litellm	all,entity-resolution-llm,litellm
+B	10454	conductor-python	2.1.0	2026-12-02	anthropic,openai	agents,anthropic,openai
+A	10460	fast-agent-mcp	0.11.6	2026-12-26	anthropic,google-genai,openai	-
+A	10514	serena-agent	2.1.0	2026-10-19	anthropic	-
+B	10558	cua-bench	0.4.50	2026-12-25	anthropic	agents,all
+A	10588	surya-ocr	0.24.1	2026-12-04	openai	-
+A	10597	composio-openai	0.37.0	2026-12-17	openai	-
+A	10620	datacurve-pier	0.3.1	2026-08-11	anthropic,litellm	-
+out: only in an extra for maintainers	10674	spawnllm	0.18.2	2026-12-17		-
+A	10683	tokencost	0.1.26	2025-08-13	anthropic	-
+out: only in an extra for maintainers	10753	opentelemetry-instrumentation-genai-openai	1.4b0	2026-12-16		-
+A	10755	mistralai-evaluations	0.12.1	2026-12-21	mistralai	-
+out: only in an extra for maintainers	10771	paper-qa	2026.8.12	2026-08-12		-
+out: only in an extra for maintainers	10797	semble	0.9.2	2026-12-15		-
+A	10800	mineru	4.5.6	2026-12-26	openai	-
+A	10884	agent-framework-mistral	1.0.0b261112	2026-11-12	mistralai	-
+A	10903	strands-harness	0.8.0	2026-12-15	anthropic	-
+B	10993	nvidia-nat-langchain	1.10.0	2026-12-08	litellm	litellm
+A	11034	llmx	0.0.21a0	2024-02-06	cohere,openai	-
+A	11039	agent-framework-gemini	1.0.0b261112	2026-11-12	google-genai	-
+B	11091	dbt-osmosis	1.6.0	2026-11-18	openai	openai
+A	11229	omnimarket	0.4.364	2026-12-26	anthropic	-
+B	11238	sqlframe	4.13.3	2026-12-24	openai	openai
+A	11254	kater-cli	0.2.4477	2026-12-26	openai	-
+B	11357	orthography2ipa	7.123.9	2026-11-16	anthropic	silver-correction
+B	11423	autogen	0.14.1	2026-06-30	anthropic,cohere,google-genai,mistralai,openai	anthropic,cohere,deepseek,gemini,gemini-realtime,mistral,openai,openai-realtime
+A	11457	mcp-testing	0.1.0b4	2025-10-13	anthropic,openai	-
+A	11494	sap-ai-sdk-gen	7.6.0	2026-12-10	openai	-
+A	11569	memsearch	0.4.31	2026-12-24	openai	-
+A	11597	openenv-core	0.3.0	2026-05-11	openai	-
+A	11630	nooa	0.0.13	2026-11-30	litellm	-
+B	11666	mcpadapt	0.1.20	2025-10-24	google-genai	google-genai
+A	11681	composio-anthropic	0.37.0	2026-12-17	anthropic	-
+B	11682	galileo	2.7.0	2026-10-14	litellm,openai	all,crewai,openai
+B	11717	nemo-fabric-adapters-mini-swe-agent	0.8.0	2026-12-16	litellm	full,harness
+A	11823	deepteam	1.0.10	2026-10-16	openai	-
+A	11914	hindsight-api-slim	1.4.1	2026-12-22	anthropic,cohere,google-genai,litellm,openai	-
+A	11916	pyserini	2.5.0	2026-11-30	openai	-
+out: only in an extra for maintainers	11925	archil	0.28.0	2026-12-14		-
+B	11959	hol-guard	3.63.0	2026-12-23	litellm	cisco
+A	11974	forecasting-tools	0.3.8	2026-12-23	litellm,openai	-
+A	12009	datarobot-moderations	11.5.8	2026-12-18	openai	-
+A	12054	litellm-core	1.115.1	2026-12-25	openai	-
+A	12123	apache-airflow-providers-openai	3.0.1	2026-12-23	openai	-
+B	12125	gllm-inference-binary	0.6.200	2026-12-23	anthropic,cohere,google-genai,litellm,openai	anthropic,cohere,datasaur,google,litellm,openai
+B	12160	pgvecto-rs	0.2.2	2024-10-08	openai	sdk
+B	12230	socid-extractor	0.1.2	2026-11-20	openai	ai
+A	12231	textarena	0.7.4	2025-10-16	openai	-
+A	12236	praisonaiagents	1.12.0	2026-12-25	openai	-
+B	12242	highcharts-core	1.11.0	2026-05-19	anthropic,openai	ai,soft
+A	12263	cua-agent	0.9.1	2026-10-19	litellm	-
+out: only in an extra for maintainers	12288	inspect-petri	3.2.0	2026-12-11		-
+A	12289	infinity-parser2	0.4.0	2026-08-27	openai	-
+A	12402	langchain-parallel	0.5.0	2026-07-13	openai	-
+B	12415	fleet-python	0.2.133	2026-08-06	google-genai	eval
+B	12432	skylos	5.13.0	2026-12-18	litellm	all,llm
+B	12465	getstream	9.0.0	2026-12-22	openai	openai-realtime
+A	12466	guardrails-ai	0.11.0	2026-08-14	litellm,openai	-
+A	12503	qwen-agent	0.0.34	2026-02-16	openai	-
+out: only in an extra for maintainers	12623	monocle-apptrace	0.8.16	2026-10-30		-
+A	12742	pr-agent	0.51.0	2026-11-30	anthropic,litellm,openai	-
+B	12757	nemo-fabric-adapters-nooa	0.8.0	2026-12-16	litellm	full,harness
+B	12778	mavproxy	1.8.75	2026-09-24	openai	recommended
+A	12793	canvas	1.37.0	2026-12-18	anthropic	-
+B	12887	glances	5.0.1	2026-12-24	anthropic,litellm,openai	llm-anthropic,llm-litellm,llm-ollama,llm-openai
+A	12888	marker-pdf	2.2.1	2026-11-27	anthropic,google-genai,openai	-
+A	12903	bfcl-eval	2026.3.23	2026-03-23	anthropic,cohere,google-genai,mistralai,openai	-
+B	12925	apache-airflow-providers-common-ai	1.3.0	2026-12-08	anthropic,google-genai,openai	anthropic,google,openai
+A	12980	teddy-cli	0.3.1	2026-12-15	litellm	-
+B	13038	kugelaudio	2.12.0	2026-12-22	openai	live
+B	13204	an	0.1.477	2026-12-23	anthropic	vision
+B	13222	pyg-nightly	2.9.0.dev20261226	2026-12-26	openai	rag
+A	13225	openevolve	0.4.2	2026-12-25	openai	-
+A	13304	pyrit	1.2.1	2026-11-16	openai	-
+out: only in an extra for maintainers	13378	cmpnd	0.191.0	2026-12-24		-
+A	13388	pdf2zh-next	2.10.2	2026-11-07	openai	-
+A	13391	anton-agent	2.26.12.20.1	2026-12-20	anthropic,openai	-
+B	13409	nemo-safe-synthesizer	0.2.2	2026-12-17	openai	cpu,cu129,cu130
+A	13434	hud	0.6.28	2026-12-25	anthropic,google-genai,openai	-
+A	13474	taskuary	0.5.1.2	2026-12-25	anthropic	-
+A	13508	babeldoc	0.8.2	2026-12-08	openai	-
+A	13644	embedchain	0.1.128	2025-03-25	openai	-
+B	13678	a11-kit	0.11.2	2026-12-26	anthropic,google-genai,openai	claude,gemini,llm,openai,openrouter,vllm
+B	13753	tinfoil	0.16.1	2026-12-09	openai	openai
+A	13809	nanobot-ai	0.5.1	2026-12-14	anthropic,openai	-
+A	13824	experiential	0.8.0	2026-12-24	openai	-
+A	13883	marin-core	0.2.560.dev51959325850	2026-12-26	openai	-
+B	13914	agent-framework-lab	1.0.0b261022	2026-10-22	litellm	lightning
+B	13925	solara	1.69.2	2026-12-23	openai	all
+B	13931	pygaeb	1.21.0	2026-10-29	litellm	llm
+B	13984	agent-runtimes	1.14.8	2026-12-26	anthropic,openai	anthropic,openai
+B	13992	nextcloud-mcp-server	0.279.1	2026-12-26	mistralai,openai	documents,semantic
+B	14028	marin-levanter	0.2.560.dev51959325850	2026-12-26	openai	serve
+A	14043	nemo-compass	0.3.0	2026-12-02	litellm	-
+B	14097	lintro	0.195.0	2026-12-26	anthropic,openai	ai
+A	14138	agentdojo	0.1.35	2025-10-27	anthropic,cohere,google-genai,openai	-
+A	14197	connectonion	1.9.8.post1	2026-12-25	anthropic,openai	-
+A	14198	hcaptcha-challenger	0.19.0	2025-12-21	google-genai	-
+A	14348	deepdoc-lib	0.2.6	2026-12-07	anthropic,openai	-
+B	14360	mcp-agent	0.2.6	2025-12-05	anthropic,cohere,google-genai,openai	anthropic,anthropic-bedrock,anthropic-vertex,cohere,google,openai
+B	14400	aisuite	0.2.0	2026-09-18	anthropic,cohere,google-genai,mistralai,openai	all,anthropic,cohere,deepseek,gemini,lmstudio,mistral,ollama,openai
+A	14405	ms-swift	4.6.2	2026-12-07	openai	-
+B	14491	agenticstar-platform	3.5.1	2026-12-06	openai	all,lab,rag
+A	14525	llm-anthropic	0.32	2026-12-22	anthropic	-
+A	14537	gandalf-the-grader	1.1.0	2026-10-19	litellm	-
+A	14545	exmol	3.3.0	2025-05-08	openai	-
+B	14579	fschat	0.2.36	2024-02-11	anthropic,openai	llm_judge
+A	14595	exuvia	0.4.198	2026-12-26	anthropic,openai	-
+B	14621	tooluniverse	1.6.4	2026-12-14	google-genai,openai	gemini,openai
+A	14622	llama-index-legacy	0.9.48.post4	2024-11-07	openai	-
+A	14657	langflow-base	1.14.1	2026-12-15	litellm	-
+A	14779	agntspace	1.314.2	2026-12-26	litellm	-
+A	14896	composio-gemini	0.37.0	2026-12-17	google-genai	-
+A	14923	camel-ai	0.2.90	2026-03-22	openai	-
+A	14998	django-cfg	2.4.265	2026-12-26	openai	-

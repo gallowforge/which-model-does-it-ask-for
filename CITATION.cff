@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use the data, the programs or the chart, please cite it."
+title: "Which model does it ask for? The models that popular Python packages ask for, and the day they stop"
+type: dataset
+version: "1.0"
+date-released: "2026-12-29"
+authors:
+  - family-names: Husain
+    given-names: Ali
+    website: "https://gallowforge.dev/"
+repository-code: "https://github.com/gallowforge/which-model-does-it-ask-for"
+license:
+  - CC-BY-4.0
+  - MIT
+keywords: [language model, model deprecation, model retirement, python, pypi, default model, openai, anthropic]

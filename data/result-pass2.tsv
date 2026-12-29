@@ -1,0 +1,135 @@
+group	package	version	where	model	state	day	source	host
+B	ag2	1.4.4	example	gpt-4o-mini	coming	2027-01-14	README	
+A	agent-framework-gemini	1.0.0b261112	default	gemini-embedding-2	no day		README	
+A	agent-framework-mistral	1.0.0b261112	example	mistral-large-latest	no day		docstring of agent_framework_mistral.MistralChatClient	fixed host
+B	agenticstar-platform	3.5.1	declared	text-embedding-ada-002	no day			
+B	agenticstar-platform	3.5.1	declared	gemini-2.5-flash	replaced	2026-12-01		
+B	aisuite	0.2.0	example	gpt-4o	coming	2027-01-14	README	
+B	aisuite	0.2.0	example	claude-3-5-sonnet-20240620	gone	2025-10-28	README	
+A	any-llm-sdk	1.59.3	example	gpt-4o-mini	coming	2027-01-14	README	
+B	autoevals	0.6.2	example	claude-sonnet-4-6	no day		README	
+B	autoevals	0.6.2	default	gpt-6-luna	no day		README	fixed host
+B	banks	2.5.1	example	gpt-3.5-turbo-0125	gone	2026-10-23	README	
+B	chonkie	1.7.0	declared	mistral-ocr-latest	no day			
+B	chonkie	1.7.0	declared	text-embedding-3-small	no day			
+B	chonkie	1.7.0	declared	embed-english-light-v3.0	no day			
+B	chonkie	1.7.0	declared	gemini-embedding-001	coming	2028-05-14		
+B	chonkie	1.7.0	declared	gpt-4o	coming	2027-01-14		
+B	chonkie	1.7.0	declared	gemini-3-pro-preview	gone	2026-03-09		
+B	chonkie	1.7.0	declared	gpt-4.1	coming	2027-01-14		
+A	cisco-ai-skill-scanner	2.3.4	declared	claude-sonnet-5-5	no day			
+A	connectonion	1.9.8.post1	declared	o4-mini	gone	2026-10-23		
+A	connectonion	1.9.8.post1	declared	gemini-2.5-flash-image	coming	2027-03-15		
+B	deep-translator	1.11.4	default	gpt-3.5-turbo	gone	2026-10-23	README	
+A	deepeval	4.3.7	default	gpt-5.4	no day		README	
+A	django-cfg	2.4.265	declared	text-embedding-3-small	no day			
+A	django-cfg	2.4.265	declared	gpt-4.1-nano	gone	2026-10-23		
+B	dspy	3.5.1	example	gpt-4o-mini	coming	2027-01-14	docstring of dspy.BestOfN	
+B	ecologits	0.12.0	example	gpt-4o-mini	coming	2027-01-14	README	
+A	exmol	3.3.0	declared	gpt-4o	coming	2027-01-14		
+B	fhaviary	0.37.0	declared	gpt-4o	coming	2027-01-14		
+A	fhlmi	1.12.1	example	gpt-4	gone	2026-10-23	README	
+A	fhlmi	1.12.1	example	text-embedding-3-small	no day		README	
+A	fhlmi	1.12.1	default	gpt-4o-2024-11-20	coming	2027-01-14	README	
+A	forecasting-tools	0.3.8	example	gpt-6-sol	no day		README	
+A	forecasting-tools	0.3.8	declared	gpt-4o	coming	2027-01-14	README	
+A	forecasting-tools	0.3.8	declared	gpt-6-sol	no day		README	
+B	galileo	2.7.0	example	gpt-4o	coming	2027-01-14	README	
+A	google-adk	2.17.1	declared	gemini-live-2.5-flash-native-audio	no day			
+A	google-adk	2.17.1	declared	gemini-3.5-flash	replaced	2026-10-08		
+A	google-antigravity	0.1.24	default	gemini-4-hydrogen	no day		README	
+A	harbor-rewardkit	0.2.4	declared	claude-opus-5-5	no day			
+A	headroom-ai	0.46.0	declared	claude-sonnet-4-5-20250929	gone	2026-11-30		
+A	hermes-agent	0.19.0	declared	claude-opus-4-20250514	gone	2026-06-15		
+A	hermes-agent	0.19.0	declared	claude-sonnet-4.6	no day			
+A	hermes-agent	0.19.0	declared	gemini-3-flash-preview	no day			
+A	instructor	1.18.0	example	gpt-6-luna	no day		README	
+A	instructor	1.18.0	declared	gpt-6-luna	no day		README	
+A	langchain-anthropic	1.9.3	example	claude-opus-5-5	no day		docstring of langchain_anthropic.ChatAnthropic	
+A	langchain-anthropic	1.9.3	declared	claude-sonnet-4-6	no day		docstring of langchain_anthropic.ChatAnthropic	
+B	langchain-aws	1.10.4	declared	gpt-3.5-turbo	gone	2026-10-23		
+A	langchain-cohere	0.6.0	example	command-a-vision-07-2025	no day		README	fixed host
+A	langchain-cohere	0.6.0	example	embed-english-light-v3.0	no day		README	fixed host
+A	langchain-google-genai	4.6.1	example	gemini-3.1-pro-preview	no day		docstring of langchain_google_genai.ChatGoogleGenerativeAI	
+A	langchain-google-genai	4.6.1	example	gemini-3.5-flash	replaced	2026-10-08	docstring of langchain_google_genai.ChatGoogleGenerativeAI	
+A	langchain-google-genai	4.6.1	example	gemini-3.7-flash	replaced	2026-10-08	docstring of langchain_google_genai.ChatGoogleGenerativeAI	
+B	langchain-google-vertexai	3.3.0	default	gemini-3.1-flash-lite	coming	2027-05-07	docstring of langchain_google_vertexai.ChatVertexAI	
+B	langchain-google-vertexai	3.3.0	declared	gemini-2.5-flash	replaced	2026-12-01	docstring of langchain_google_vertexai.ChatVertexAI	
+B	langchain-google-vertexai	3.3.0	declared	imagen-3.0-generate-002	gone	2025-11-10	docstring of langchain_google_vertexai.ChatVertexAI	
+A	langchain-litellm	0.12.0	example	gpt-4o-mini	coming	2027-01-14	docstring of langchain_litellm.ChatLiteLLMRouter	
+A	langchain-openai	1.8.11	example	gpt-6-astra	no day		docstring of langchain_openai.ChatOpenAI	
+A	langchain-openai	1.8.11	example	gpt-5.6-sol	no day		docstring of langchain_openai.ChatOpenAI	
+A	langchain-openai	1.8.11	default	gpt-3.5-turbo	gone	2026-10-23	docstring of langchain_openai.ChatOpenAI	
+A	langchain-openai	1.8.11	declared	gpt-3.5-turbo-instruct	gone	2026-09-28	docstring of langchain_openai.ChatOpenAI	
+A	langchain-openai	1.8.11	declared	text-embedding-ada-002	no day		docstring of langchain_openai.ChatOpenAI	
+A	langextract	1.7.3	example	gemini-3.5-flash	replaced	2026-10-08	README	
+A	langextract	1.7.3	default	gemini-3.5-flash	replaced	2026-10-08	README	
+B	langsmith	0.18.3	example	gpt-5.4	no day		README	
+A	langwatch-scenario	2.0.0	declared	gpt-4o-transcribe	coming	2027-02-26		
+A	langwatch-scenario	2.0.0	declared	gemini-2.5-flash-native-audio-latest	no day			
+A	langwatch-scenario	2.0.0	declared	gpt-realtime-mini	coming	2027-01-20		
+A	lightrag-hku	1.5.8	declared	gpt-4o-mini	coming	2027-01-14		
+A	litellm-core	1.115.1	example	gpt-6.1-sol	no day		README	
+A	litellm-core	1.115.1	example	claude-sonnet-4-20250514	gone	2026-06-15	README	
+A	litellm-core	1.115.1	example	gpt-6-luna	no day		README	
+A	litellm	1.115.1	example	gpt-6.1-sol	no day		README	
+A	litellm	1.115.1	example	claude-sonnet-4-20250514	gone	2026-06-15	README	
+A	litellm	1.115.1	example	gpt-6-luna	no day		README	
+A	livekit-agents	1.9.7	declared	gemma-4-31b-it	no day			
+A	livekit-plugins-anthropic	1.9.7	declared	claude-sonnet-4-6	no day			
+A	livekit-plugins-google	1.9.7	declared	gemini-3.8-flash	no day			
+A	livekit-plugins-google	1.9.7	declared	gemini-decision-2	no day			
+A	livekit-plugins-openai	1.9.7	declared	gpt-4o-mini-transcribe	coming	2027-02-26		
+A	livekit-plugins-openai	1.9.7	declared	gpt-4o-mini-tts	coming	2027-01-06		
+A	livekit-plugins-openai	1.9.7	declared	gpt-4.1	coming	2027-01-14		
+A	livekit-plugins-openai	1.9.7	declared	gpt-6-luna	no day			
+A	livekit-plugins-openai	1.9.7	declared	text-embedding-3-small	no day			
+A	llama-index-embeddings-google-genai	0.7.0	example	gemini-embedding-2-preview	replaced	2026-11-06	README	
+A	llama-index-embeddings-google-genai	0.7.0	default	gemini-embedding-2-preview	replaced	2026-11-06	README	
+A	llama-index-embeddings-openai	0.8.0	declared	text-embedding-ada-002	no day			
+A	llama-index-llms-anthropic	0.13.2	declared	claude-2.1	gone	2025-07-21		
+A	llama-index-llms-google-genai	0.12.1	example	gemini-3-flash-preview	no day		README	
+A	llama-index-llms-google-genai	0.12.1	default	gemini-3.7-flash	replaced	2026-10-08	README	
+A	llama-index-llms-openai	0.9.1	example	gpt-3.5-turbo	gone	2026-10-23	README	
+A	llama-index-llms-openai	0.9.1	default	gpt-3.5-turbo	gone	2026-10-23	README	
+A	llama-index-llms-openai	0.9.1	declared	gpt-4o-mini	coming	2027-01-14	README	
+A	llm-anthropic	0.32	example	claude-opus-5	no day		README	
+A	llm-anthropic	0.32	default	claude-sonnet-5-6	no day		README	
+A	llm-anthropic	0.32	default	claude-haiku-4-5-20251001	no day		README	
+A	llm-anthropic	0.32	default	claude-fable-5-2	no day		README	
+A	llm-anthropic	0.32	default	gpt-6-luna	no day		README	
+A	llmx	0.0.21a0	example	gpt-4	gone	2026-10-23	README	
+A	llmx	0.0.21a0	default	gpt-3.5-turbo	gone	2026-10-23	README	
+A	mem0ai	2.2.1	example	gpt-5-mini	gone	2026-12-11	README	
+A	mem0ai	2.2.1	default	text-embedding-3-small	no day		README	
+A	memsearch	0.4.31	example	gpt-6-luna	no day		README	
+A	memsearch	0.4.31	default	text-embedding-3-small	no day		README	
+A	mistralai-agents	1.2.1	example	mistral-large-4	no day		README	fixed host
+A	mistralai-evaluations	0.12.1	declared	mistral-small-latest	no day			
+A	mistralai-workflows-plugins-mistralai	4.3.1	declared	mistral-medium-latest	coming	2027-04-30		
+A	mistralai-workflows	4.4.0	declared	mistral-small-latest	no day			
+A	model-library	0.1.42	default	claude-opus-4-6	no day		README	
+B	neo4j-graphrag	1.24.0	example	text-embedding-3-large	no day		README	
+B	neo4j-graphrag	1.24.0	default	text-embedding-ada-002	no day		README	
+A	openai-agents	0.30.0	default	gpt-5.6-luna	no day		README	
+A	openai-agents	0.30.0	default	gpt-realtime-2.1	no day		README	fixed host
+A	openai-agents	0.30.0	declared	gpt-6-luna	no day		README	
+A	openhands-sdk	1.73.1	declared	gpt-5.6	no day			
+A	pdf2zh-next	2.10.2	declared	gpt-4o-mini	coming	2027-01-14		
+A	pdf2zh-next	2.10.2	declared	gemma-2-it	no day			
+A	pdf2zh-next	2.10.2	declared	gemini-1.5-flash	no day			
+A	praisonai	4.12.0	default	gpt-6-luna	no day		README	
+A	praisonai	4.12.0	declared	text-embedding-3-small	no day		README	
+A	praisonai	4.12.0	declared	claude-haiku-4-5	no day		README	
+A	praisonaiagents	1.12.0	default	gpt-6-luna	no day		README	
+A	praisonaiagents	1.12.0	declared	text-embedding-3-small	no day		README	
+B	pydantic-ai-slim	2.84.0	example	gpt-5.2	no day		docstring of pydantic_ai.Agent	
+B	pygaeb	1.21.0	example	gpt-4o	coming	2027-01-14	README	
+B	pygaeb	1.21.0	default	claude-sonnet-4-6	no day		README	
+A	ragas	0.4.4	example	gpt-4o	coming	2027-01-14	README	
+A	tom-swe	1.0.3	declared	text-embedding-3-large	no day			
+A	traceai-litellm	0.1.12	example	gpt-3.5-turbo	gone	2026-10-23	README	
+A	traceai-openai	0.1.16	example	gpt-4o-mini	coming	2027-01-14	README	
+A	unclecode-litellm	1.81.13	example	gpt-4o	coming	2027-01-14	README	
+A	unclecode-litellm	1.81.13	example	claude-sonnet-4-20250514	gone	2026-06-15	README	
+A	unclecode-litellm	1.81.13	declared	dall-e-2	gone	2026-05-12	README	

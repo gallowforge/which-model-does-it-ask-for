@@ -1,0 +1,319 @@
+what	on the page	counted again	the same
+headline: packages that send, and gone or stopping (1)	32	32	yes
+headline: packages that send, and gone or stopping (2)	13	13	yes
+sent, of all in the group, percent (1)	32	32	yes
+sent, of all in the group, percent (2)	170	170	yes
+sent, of all in the group, percent (3)	18.8	18.8	yes
+bar of the share, and the share (1)	10	10	yes
+bar of the share, and the share (2)	40.6	40.6	yes
+bar of the second pass, same, of (1)	95	95	yes
+bar of the second pass, same, of (2)	32	32	yes
+bar of the second pass, same, of (3)	32	32	yes
+known before; without them (1)	19	19	yes
+known before; without them (2)	10	10	yes
+known before; without them (3)	26	26	yes
+known before; without them (4)	38.5	38.5	yes
+no model named: packages, due, headline (1)	17	17	yes
+no model named: packages, due, headline (2)	4	4	yes
+no model named: packages, due, headline (3)	13	13	yes
+the one there for its default alone	langchain-openai	langchain-openai	yes
+length of the list; the group (1)	15,000	15,000	yes
+length of the list; the group (2)	170	170	yes
+close to the bar (1)	32	32	yes
+close to the bar (2)	30	30	yes
+the relatives (1)	three	three	yes
+the relatives (2)	13	13	yes
+the relatives (3)	11	11	yes
+the relatives (4)	30	30	yes
+without a request, and why (1)	138	138	yes
+without a request, and why (2)	51	51	yes
+without a request, and why (3)	10	10	yes
+without a request, and why (4)	5	5	yes
+without a request, and why (5)	77	77	yes
+only an extra: packages, sent, due (1)	125	125	yes
+only an extra: packages, sent, due (2)	13	13	yes
+only an extra: packages, sent, due (3)	8	8	yes
+headings of the lists	32	32	yes
+headings of the lists	13	13	yes
+the plan's bar, one in	four	four	yes
+wide drawing: sent, of (1)	32	32	yes
+wide drawing: sent, of (2)	170	170	yes
+wide drawing: without a request	138	138	yes
+wide drawing:  no longer answered	9	9	yes
+wide drawing:  stop on	4	4	yes
+wide drawing:  ask only for models without suc	19	19	yes
+wide drawing:  ask for a model (?:that its pro	9	9	yes
+wide drawing:  ask for (?:a model|one) that st	4	4	yes
+wide drawing: orange squares	9	9	yes
+wide drawing: half squares	4	4	yes
+wide drawing: grey squares	19	19	yes
+wide drawing: empty squares	138	138	yes
+wide drawing: rows	16	16	yes
+wide drawing: bars, days long	[16, 18, 18, 18, 18, 18, 18, 65, 65, 65, 65, 65, 65, 195, 195, 195]	[16, 18, 18, 18, 18, 18, 18, 65, 65, 65, 65, 65, 65, 195, 195, 195]	yes
+litellm: version	1.115.1	1.115.1	yes
+litellm, claude-sonnet-4-20250514: how	example	example	yes
+litellm, claude-sonnet-4-20250514: day	15 Jun 2026	15 Jun 2026	yes
+litellm-core: version	1.115.1	1.115.1	yes
+litellm-core, claude-sonnet-4-20250514: how	example	example	yes
+litellm-core, claude-sonnet-4-20250514: day	15 Jun 2026	15 Jun 2026	yes
+unclecode-litellm: version	1.81.13	1.81.13	yes
+unclecode-litellm, claude-sonnet-4-20250514: how	example	example	yes
+unclecode-litellm, claude-sonnet-4-20250514: day	15 Jun 2026	15 Jun 2026	yes
+unclecode-litellm, gpt-4o: how	example	example	yes
+unclecode-litellm, gpt-4o: day	14 Jan 2027	14 Jan 2027	yes
+fhlmi: version	1.12.1	1.12.1	yes
+fhlmi, gpt-4: how	example	example	yes
+fhlmi, gpt-4: day	23 Oct 2026	23 Oct 2026	yes
+fhlmi, gpt-4o-2024-11-20: how	default	default	yes
+fhlmi, gpt-4o-2024-11-20: day	14 Jan 2027	14 Jan 2027	yes
+langchain-openai: version	1.8.11	1.8.11	yes
+langchain-openai, gpt-3.5-turbo: how	default	default	yes
+langchain-openai, gpt-3.5-turbo: day	23 Oct 2026	23 Oct 2026	yes
+llama-index-llms-openai: version	0.9.1	0.9.1	yes
+llama-index-llms-openai, gpt-3.5-turbo: how	both	both	yes
+llama-index-llms-openai, gpt-3.5-turbo: day	23 Oct 2026	23 Oct 2026	yes
+llmx: version	0.0.21a0	0.0.21a0	yes
+llmx, gpt-3.5-turbo: how	default	default	yes
+llmx, gpt-3.5-turbo: day	23 Oct 2026	23 Oct 2026	yes
+llmx, gpt-4: how	example	example	yes
+llmx, gpt-4: day	23 Oct 2026	23 Oct 2026	yes
+traceai-litellm: version	0.1.12	0.1.12	yes
+traceai-litellm, gpt-3.5-turbo: how	example	example	yes
+traceai-litellm, gpt-3.5-turbo: day	23 Oct 2026	23 Oct 2026	yes
+mem0ai: version	2.2.1	2.2.1	yes
+mem0ai, gpt-5-mini: how	example	example	yes
+mem0ai, gpt-5-mini: day	11 Dec 2026	11 Dec 2026	yes
+any-llm-sdk: version	1.59.3	1.59.3	yes
+any-llm-sdk, gpt-4o-mini: how	example	example	yes
+any-llm-sdk, gpt-4o-mini: day	14 Jan 2027	14 Jan 2027	yes
+langchain-litellm: version	0.12.0	0.12.0	yes
+langchain-litellm, gpt-4o-mini: how	example	example	yes
+langchain-litellm, gpt-4o-mini: day	14 Jan 2027	14 Jan 2027	yes
+ragas: version	0.4.4	0.4.4	yes
+ragas, gpt-4o: how	example	example	yes
+ragas, gpt-4o: day	14 Jan 2027	14 Jan 2027	yes
+traceai-openai: version	0.1.16	0.1.16	yes
+traceai-openai, gpt-4o-mini: how	example	example	yes
+traceai-openai, gpt-4o-mini: day	14 Jan 2027	14 Jan 2027	yes
+wide drawing: rows read	16	16	yes
+phone drawing: sent, of (1)	32	32	yes
+phone drawing: sent, of (2)	170	170	yes
+phone drawing: without a request	138	138	yes
+phone drawing:  no longer answered	9	9	yes
+phone drawing:  stop on	4	4	yes
+phone drawing:  ask only for models without suc	19	19	yes
+phone drawing:  ask for a model (?:that its pro	9	9	yes
+phone drawing:  ask for (?:a model|one) that st	4	4	yes
+phone drawing: orange squares	9	9	yes
+phone drawing: half squares	4	4	yes
+phone drawing: grey squares	19	19	yes
+phone drawing: empty squares	138	138	yes
+phone drawing: rows	16	16	yes
+phone drawing: bars, days long	[16, 18, 18, 18, 18, 18, 18, 65, 65, 65, 65, 65, 65, 195, 195, 195]	[16, 18, 18, 18, 18, 18, 18, 65, 65, 65, 65, 65, 65, 195, 195, 195]	yes
+record of fhlmi: models	['gpt-4', 'gpt-4o-2024-11-20', 'text-embedding-3-small']	['gpt-4', 'gpt-4o-2024-11-20', 'text-embedding-3-small']	yes
+record of fhlmi: version	1.12.1	1.12.1	yes
+record of fhlmi: released	14 Dec 2026	14 Dec 2026	yes
+record of fhlmi: gpt-4	no longer answered since 23 Oct 2026	no longer answered since 23 Oct 2026	yes
+record of fhlmi: gpt-4o-2024-11-20	stops on 14 Jan 2027	stops on 14 Jan 2027	yes
+record of fhlmi: text-embedding-3-small	no announced day	no announced day	yes
+record of langchain-openai: models	['gpt-3.5-turbo', 'gpt-5.6-sol', 'gpt-6-astra']	['gpt-3.5-turbo', 'gpt-5.6-sol', 'gpt-6-astra']	yes
+record of langchain-openai: version	1.8.11	1.8.11	yes
+record of langchain-openai: released	17 Dec 2026	17 Dec 2026	yes
+record of langchain-openai: gpt-3.5-turbo	no longer answered since 23 Oct 2026	no longer answered since 23 Oct 2026	yes
+record of langchain-openai: gpt-5.6-sol	no announced day	no announced day	yes
+record of langchain-openai: gpt-6-astra	no announced day	no announced day	yes
+record of litellm: models	['claude-sonnet-4-20250514', 'gpt-6-luna', 'gpt-6.1-sol']	['claude-sonnet-4-20250514', 'gpt-6-luna', 'gpt-6.1-sol']	yes
+record of litellm: version	1.115.1	1.115.1	yes
+record of litellm: released	25 Dec 2026	25 Dec 2026	yes
+record of litellm: claude-sonnet-4-20250514	no longer answered since 15 Jun 2026	no longer answered since 15 Jun 2026	yes
+record of litellm: gpt-6-luna	no announced day	no announced day	yes
+record of litellm: gpt-6.1-sol	no announced day	no announced day	yes
+record of litellm-core: models	['claude-sonnet-4-20250514', 'gpt-6-luna', 'gpt-6.1-sol']	['claude-sonnet-4-20250514', 'gpt-6-luna', 'gpt-6.1-sol']	yes
+record of litellm-core: version	1.115.1	1.115.1	yes
+record of litellm-core: released	25 Dec 2026	25 Dec 2026	yes
+record of litellm-core: claude-sonnet-4-20250514	no longer answered since 15 Jun 2026	no longer answered since 15 Jun 2026	yes
+record of litellm-core: gpt-6-luna	no announced day	no announced day	yes
+record of litellm-core: gpt-6.1-sol	no announced day	no announced day	yes
+record of llama-index-llms-openai: models	['gpt-3.5-turbo']	['gpt-3.5-turbo']	yes
+record of llama-index-llms-openai: version	0.9.1	0.9.1	yes
+record of llama-index-llms-openai: released	2 Dec 2026	2 Dec 2026	yes
+record of llama-index-llms-openai: gpt-3.5-turbo	no longer answered since 23 Oct 2026	no longer answered since 23 Oct 2026	yes
+record of llmx: models	['gpt-3.5-turbo', 'gpt-4']	['gpt-3.5-turbo', 'gpt-4']	yes
+record of llmx: version	0.0.21a0	0.0.21a0	yes
+record of llmx: released	6 Feb 2024	6 Feb 2024	yes
+record of llmx: gpt-3.5-turbo	no longer answered since 23 Oct 2026	no longer answered since 23 Oct 2026	yes
+record of llmx: gpt-4	no longer answered since 23 Oct 2026	no longer answered since 23 Oct 2026	yes
+record of mem0ai: models	['gpt-5-mini', 'text-embedding-3-small']	['gpt-5-mini', 'text-embedding-3-small']	yes
+record of mem0ai: version	2.2.1	2.2.1	yes
+record of mem0ai: released	25 Sep 2026	25 Sep 2026	yes
+record of mem0ai: gpt-5-mini	no longer answered since 11 Dec 2026	no longer answered since 11 Dec 2026	yes
+record of mem0ai: text-embedding-3-small	no announced day	no announced day	yes
+record of traceai-litellm: models	['gpt-3.5-turbo']	['gpt-3.5-turbo']	yes
+record of traceai-litellm: version	0.1.12	0.1.12	yes
+record of traceai-litellm: released	12 Nov 2026	12 Nov 2026	yes
+record of traceai-litellm: gpt-3.5-turbo	no longer answered since 23 Oct 2026	no longer answered since 23 Oct 2026	yes
+record of unclecode-litellm: models	['claude-sonnet-4-20250514', 'gpt-4o']	['claude-sonnet-4-20250514', 'gpt-4o']	yes
+record of unclecode-litellm: version	1.81.13	1.81.13	yes
+record of unclecode-litellm: released	24 Mar 2026	24 Mar 2026	yes
+record of unclecode-litellm: claude-sonnet-4-20250514	no longer answered since 15 Jun 2026	no longer answered since 15 Jun 2026	yes
+record of unclecode-litellm: gpt-4o	stops on 14 Jan 2027	stops on 14 Jan 2027	yes
+record of any-llm-sdk: models	['gpt-4o-mini']	['gpt-4o-mini']	yes
+record of any-llm-sdk: version	1.59.3	1.59.3	yes
+record of any-llm-sdk: released	22 Dec 2026	22 Dec 2026	yes
+record of any-llm-sdk: gpt-4o-mini	stops on 14 Jan 2027	stops on 14 Jan 2027	yes
+record of langchain-litellm: models	['gpt-4o-mini']	['gpt-4o-mini']	yes
+record of langchain-litellm: version	0.12.0	0.12.0	yes
+record of langchain-litellm: released	29 Nov 2026	29 Nov 2026	yes
+record of langchain-litellm: gpt-4o-mini	stops on 14 Jan 2027	stops on 14 Jan 2027	yes
+record of ragas: models	['gpt-4o']	['gpt-4o']	yes
+record of ragas: version	0.4.4	0.4.4	yes
+record of ragas: released	14 Nov 2026	14 Nov 2026	yes
+record of ragas: gpt-4o	stops on 14 Jan 2027	stops on 14 Jan 2027	yes
+record of traceai-openai: models	['gpt-4o-mini']	['gpt-4o-mini']	yes
+record of traceai-openai: version	0.1.16	0.1.16	yes
+record of traceai-openai: released	20 Nov 2026	20 Nov 2026	yes
+record of traceai-openai: gpt-4o-mini	stops on 14 Jan 2027	stops on 14 Jan 2027	yes
+record of agent-framework-gemini: models	['gemini-embedding-2']	['gemini-embedding-2']	yes
+record of agent-framework-gemini: version	1.0.0b261112	1.0.0b261112	yes
+record of agent-framework-gemini: released	12 Nov 2026	12 Nov 2026	yes
+record of agent-framework-gemini: gemini-embedding-2	no announced day	no announced day	yes
+record of agent-framework-mistral: models	['mistral-large-latest']	['mistral-large-latest']	yes
+record of agent-framework-mistral: version	1.0.0b261112	1.0.0b261112	yes
+record of agent-framework-mistral: released	12 Nov 2026	12 Nov 2026	yes
+record of agent-framework-mistral: mistral-large-latest	no announced day	no announced day	yes
+record of deepeval: models	['gpt-5.4']	['gpt-5.4']	yes
+record of deepeval: version	4.3.7	4.3.7	yes
+record of deepeval: released	1 Dec 2026	1 Dec 2026	yes
+record of deepeval: gpt-5.4	no announced day	no announced day	yes
+record of forecasting-tools: models	['gpt-6-sol']	['gpt-6-sol']	yes
+record of forecasting-tools: version	0.3.8	0.3.8	yes
+record of forecasting-tools: released	23 Dec 2026	23 Dec 2026	yes
+record of forecasting-tools: gpt-6-sol	no announced day	no announced day	yes
+record of google-antigravity: models	['gemini-4-hydrogen']	['gemini-4-hydrogen']	yes
+record of google-antigravity: version	0.1.24	0.1.24	yes
+record of google-antigravity: released	19 Nov 2026	19 Nov 2026	yes
+record of google-antigravity: gemini-4-hydrogen	no announced day	no announced day	yes
+record of instructor: models	['gpt-6-luna']	['gpt-6-luna']	yes
+record of instructor: version	1.18.0	1.18.0	yes
+record of instructor: released	26 Nov 2026	26 Nov 2026	yes
+record of instructor: gpt-6-luna	no announced day	no announced day	yes
+record of langchain-anthropic: models	['claude-opus-5-5']	['claude-opus-5-5']	yes
+record of langchain-anthropic: version	1.9.3	1.9.3	yes
+record of langchain-anthropic: released	22 Dec 2026	22 Dec 2026	yes
+record of langchain-anthropic: claude-opus-5-5	no announced day	no announced day	yes
+record of langchain-cohere: models	['command-a-vision-07-2025', 'embed-english-light-v3.0']	['command-a-vision-07-2025', 'embed-english-light-v3.0']	yes
+record of langchain-cohere: version	0.6.0	0.6.0	yes
+record of langchain-cohere: released	1 Jun 2026	1 Jun 2026	yes
+record of langchain-cohere: command-a-vision-07-2025	no announced day	no announced day	yes
+record of langchain-cohere: embed-english-light-v3.0	no announced day	no announced day	yes
+record of langchain-google-genai: models	['gemini-3.1-pro-preview', 'gemini-3.5-flash', 'gemini-3.7-flash']	['gemini-3.1-pro-preview', 'gemini-3.5-flash', 'gemini-3.7-flash']	yes
+record of langchain-google-genai: version	4.6.1	4.6.1	yes
+record of langchain-google-genai: released	21 Dec 2026	21 Dec 2026	yes
+record of langchain-google-genai: gemini-3.5-flash	answered by gemini-3.6-flash	answered by gemini-3.6-flash	yes
+record of langchain-google-genai: gemini-3.7-flash	answered by gemini-3.8-flash	answered by gemini-3.8-flash	yes
+record of langchain-google-genai: gemini-3.1-pro-preview	no announced day	no announced day	yes
+record of langextract: models	['gemini-3.5-flash']	['gemini-3.5-flash']	yes
+record of langextract: version	1.7.3	1.7.3	yes
+record of langextract: released	22 Dec 2026	22 Dec 2026	yes
+record of langextract: gemini-3.5-flash	answered by gemini-3.6-flash	answered by gemini-3.6-flash	yes
+record of llama-index-embeddings-google-genai: models	['gemini-embedding-2-preview']	['gemini-embedding-2-preview']	yes
+record of llama-index-embeddings-google-genai: version	0.7.0	0.7.0	yes
+record of llama-index-embeddings-google-genai: released	14 Nov 2026	14 Nov 2026	yes
+record of llama-index-embeddings-google-genai: gemini-embedding-2-preview	answered by gemini-embedding-2	answered by gemini-embedding-2	yes
+record of llama-index-llms-google-genai: models	['gemini-3-flash-preview', 'gemini-3.7-flash']	['gemini-3-flash-preview', 'gemini-3.7-flash']	yes
+record of llama-index-llms-google-genai: version	0.12.1	0.12.1	yes
+record of llama-index-llms-google-genai: released	1 Dec 2026	1 Dec 2026	yes
+record of llama-index-llms-google-genai: gemini-3.7-flash	answered by gemini-3.8-flash	answered by gemini-3.8-flash	yes
+record of llama-index-llms-google-genai: gemini-3-flash-preview	no announced day	no announced day	yes
+record of llm-anthropic: models	['claude-fable-5-2', 'claude-haiku-4-5-20251001', 'claude-opus-5', 'claude-sonnet-5-6', 'gpt-6-luna']	['claude-fable-5-2', 'claude-haiku-4-5-20251001', 'claude-opus-5', 'claude-sonnet-5-6', 'gpt-6-luna']	yes
+record of llm-anthropic: version	0.32	0.32	yes
+record of llm-anthropic: released	22 Dec 2026	22 Dec 2026	yes
+record of llm-anthropic: claude-fable-5-2	no announced day	no announced day	yes
+record of llm-anthropic: claude-haiku-4-5-20251001	no announced day	no announced day	yes
+record of llm-anthropic: claude-opus-5	no announced day	no announced day	yes
+record of llm-anthropic: claude-sonnet-5-6	no announced day	no announced day	yes
+record of llm-anthropic: gpt-6-luna	no announced day	no announced day	yes
+record of memsearch: models	['gpt-6-luna', 'text-embedding-3-small']	['gpt-6-luna', 'text-embedding-3-small']	yes
+record of memsearch: version	0.4.31	0.4.31	yes
+record of memsearch: released	24 Dec 2026	24 Dec 2026	yes
+record of memsearch: gpt-6-luna	no announced day	no announced day	yes
+record of memsearch: text-embedding-3-small	no announced day	no announced day	yes
+record of mistralai-agents: models	['mistral-large-4']	['mistral-large-4']	yes
+record of mistralai-agents: version	1.2.1	1.2.1	yes
+record of mistralai-agents: released	10 Dec 2026	10 Dec 2026	yes
+record of mistralai-agents: mistral-large-4	no announced day	no announced day	yes
+record of model-library: models	['claude-opus-4-6']	['claude-opus-4-6']	yes
+record of model-library: version	0.1.42	0.1.42	yes
+record of model-library: released	20 Nov 2026	20 Nov 2026	yes
+record of model-library: claude-opus-4-6	no announced day	no announced day	yes
+record of openai-agents: models	['gpt-5.6-luna', 'gpt-realtime-2.1']	['gpt-5.6-luna', 'gpt-realtime-2.1']	yes
+record of openai-agents: version	0.30.0	0.30.0	yes
+record of openai-agents: released	24 Dec 2026	24 Dec 2026	yes
+record of openai-agents: gpt-5.6-luna	no announced day	no announced day	yes
+record of openai-agents: gpt-realtime-2.1	no announced day	no announced day	yes
+record of praisonai: models	['gpt-6-luna']	['gpt-6-luna']	yes
+record of praisonai: version	4.12.0	4.12.0	yes
+record of praisonai: released	25 Dec 2026	25 Dec 2026	yes
+record of praisonai: gpt-6-luna	no announced day	no announced day	yes
+record of praisonaiagents: models	['gpt-6-luna']	['gpt-6-luna']	yes
+record of praisonaiagents: version	1.12.0	1.12.0	yes
+record of praisonaiagents: released	25 Dec 2026	25 Dec 2026	yes
+record of praisonaiagents: gpt-6-luna	no announced day	no announced day	yes
+record of aisuite: models	['claude-3-5-sonnet-20240620', 'gpt-4o']	['claude-3-5-sonnet-20240620', 'gpt-4o']	yes
+record of aisuite: version	0.2.0	0.2.0	yes
+record of aisuite: released	18 Sep 2026	18 Sep 2026	yes
+record of aisuite: claude-3-5-sonnet-20240620	no longer answered since 28 Oct 2025	no longer answered since 28 Oct 2025	yes
+record of aisuite: gpt-4o	stops on 14 Jan 2027	stops on 14 Jan 2027	yes
+record of banks: models	['gpt-3.5-turbo-0125']	['gpt-3.5-turbo-0125']	yes
+record of banks: version	2.5.1	2.5.1	yes
+record of banks: released	10 Sep 2026	10 Sep 2026	yes
+record of banks: gpt-3.5-turbo-0125	no longer answered since 23 Oct 2026	no longer answered since 23 Oct 2026	yes
+record of deep-translator: models	['gpt-3.5-turbo']	['gpt-3.5-turbo']	yes
+record of deep-translator: version	1.11.4	1.11.4	yes
+record of deep-translator: released	28 Jun 2023	28 Jun 2023	yes
+record of deep-translator: gpt-3.5-turbo	no longer answered since 23 Oct 2026	no longer answered since 23 Oct 2026	yes
+record of ag2: models	['gpt-4o-mini']	['gpt-4o-mini']	yes
+record of ag2: version	1.4.4	1.4.4	yes
+record of ag2: released	18 Dec 2026	18 Dec 2026	yes
+record of ag2: gpt-4o-mini	stops on 14 Jan 2027	stops on 14 Jan 2027	yes
+record of dspy: models	['gpt-4o-mini']	['gpt-4o-mini']	yes
+record of dspy: version	3.5.1	3.5.1	yes
+record of dspy: released	18 Dec 2026	18 Dec 2026	yes
+record of dspy: gpt-4o-mini	stops on 14 Jan 2027	stops on 14 Jan 2027	yes
+record of ecologits: models	['gpt-4o-mini']	['gpt-4o-mini']	yes
+record of ecologits: version	0.12.0	0.12.0	yes
+record of ecologits: released	26 Nov 2026	26 Nov 2026	yes
+record of ecologits: gpt-4o-mini	stops on 14 Jan 2027	stops on 14 Jan 2027	yes
+record of galileo: models	['gpt-4o']	['gpt-4o']	yes
+record of galileo: version	2.7.0	2.7.0	yes
+record of galileo: released	14 Oct 2026	14 Oct 2026	yes
+record of galileo: gpt-4o	stops on 14 Jan 2027	stops on 14 Jan 2027	yes
+record of pygaeb: models	['claude-sonnet-4-6', 'gpt-4o']	['claude-sonnet-4-6', 'gpt-4o']	yes
+record of pygaeb: version	1.21.0	1.21.0	yes
+record of pygaeb: released	29 Oct 2026	29 Oct 2026	yes
+record of pygaeb: gpt-4o	stops on 14 Jan 2027	stops on 14 Jan 2027	yes
+record of pygaeb: claude-sonnet-4-6	no announced day	no announced day	yes
+record of autoevals: models	['claude-sonnet-4-6', 'gpt-6-luna']	['claude-sonnet-4-6', 'gpt-6-luna']	yes
+record of autoevals: version	0.6.2	0.6.2	yes
+record of autoevals: released	13 Dec 2026	13 Dec 2026	yes
+record of autoevals: claude-sonnet-4-6	no announced day	no announced day	yes
+record of autoevals: gpt-6-luna	no announced day	no announced day	yes
+record of langchain-google-vertexai: models	['gemini-3.1-flash-lite']	['gemini-3.1-flash-lite']	yes
+record of langchain-google-vertexai: version	3.3.0	3.3.0	yes
+record of langchain-google-vertexai: released	13 Nov 2026	13 Nov 2026	yes
+record of langchain-google-vertexai: gemini-3.1-flash-lite	stops on 7 May 2027	stops on 7 May 2027	yes
+record of langsmith: models	['gpt-5.4']	['gpt-5.4']	yes
+record of langsmith: version	0.18.3	0.18.3	yes
+record of langsmith: released	23 Dec 2026	23 Dec 2026	yes
+record of langsmith: gpt-5.4	no announced day	no announced day	yes
+record of neo4j-graphrag: models	['text-embedding-3-large', 'text-embedding-ada-002']	['text-embedding-3-large', 'text-embedding-ada-002']	yes
+record of neo4j-graphrag: version	1.24.0	1.24.0	yes
+record of neo4j-graphrag: released	10 Nov 2026	10 Nov 2026	yes
+record of neo4j-graphrag: text-embedding-3-large	no announced day	no announced day	yes
+record of neo4j-graphrag: text-embedding-ada-002	no announced day	no announced day	yes
+record of pydantic-ai-slim: models	['gpt-5.2']	['gpt-5.2']	yes
+record of pydantic-ai-slim: version	2.84.0	2.84.0	yes
+record of pydantic-ai-slim: released	23 Dec 2026	23 Dec 2026	yes
+record of pydantic-ai-slim: gpt-5.2	no announced day	no announced day	yes
+records: packages	45	45	yes
+records: models	70	70	yes

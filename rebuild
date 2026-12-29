@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+# ./rebuild   the counts, the numbers, the sheet and the web page again, from the recorded runs
+set -euo pipefail
+cd "$(dirname "${BASH_SOURCE[0]}")"; export PYTHONDONTWRITEBYTECODE=1
+if [ -f data/recorded.tar.xz ]; then mkdir -p out; tar -xf data/recorded.tar.xz -C out; fi
+python3 harness/state.py 2026-12-27 15000 pass2 pass1 > /dev/null
+python3 harness/state.py 2026-12-27 15000 pass1 pass2 | grep -E '^(H1|H3)' | cut -d';' -f1,2
+cmp data/result-pass1.tsv data/result-pass2.tsv && echo "both passes: the same lines"
+python3 page/collect.py > /dev/null
+page/build

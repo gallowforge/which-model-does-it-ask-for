@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# page/build: the sheet and the web page from data/chart.json, into public/
+set -euo pipefail
+here="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"; export PAPER_KIT="${PAPER_KIT:-$(cd "$here/../paper-kit" && pwd)}" PYTHONDONTWRITEBYTECODE=1
+unset PYTHONPATH VIRTUAL_ENV || true
+[ -x "$PAPER_KIT/.venv/bin/python" ] || "$PAPER_KIT/paper" setup
+exec systemd-run --user --scope -q -p MemoryMax=2G -p MemorySwapMax=0 nice -n 15 "$PAPER_KIT/.venv/bin/python" "$here/build.py" --out "$here/../public" "$@"

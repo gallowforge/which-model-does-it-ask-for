@@ -1,0 +1,390 @@
+# read 2026-12-27 from data/pages/2026-12-27
+id	provider	state	shutdown	not_before	answered_by	reroute_day	earliest	still_listed	source
+claude-1.0	anthropic	no longer answered	2024-11-06						anthropic.md:245
+claude-1.1	anthropic	no longer answered	2024-11-06						anthropic.md:246
+claude-1.2	anthropic	no longer answered	2024-11-06						anthropic.md:247
+claude-1.3	anthropic	no longer answered	2024-11-06						anthropic.md:248
+claude-2.0	anthropic	no longer answered	2025-07-21						anthropic.md:231
+claude-2.1	anthropic	no longer answered	2025-07-21						anthropic.md:232
+claude-3-5-haiku-20241022	anthropic	no longer answered	2026-02-19						anthropic.md:96
+claude-3-5-sonnet-20240620	anthropic	no longer answered	2025-10-28						anthropic.md:206
+claude-3-5-sonnet-20241022	anthropic	no longer answered	2025-10-28						anthropic.md:207
+claude-3-7-sonnet-20250219	anthropic	no longer answered	2026-02-19						anthropic.md:93
+claude-3-haiku-20240307	anthropic	no longer answered	2026-04-20						anthropic.md:97
+claude-3-opus-20240229	anthropic	no longer answered	2026-01-05						anthropic.md:219
+claude-3-sonnet-20240229	anthropic	no longer answered	2025-07-21						anthropic.md:233
+claude-fable-5	anthropic	no announced day		2027-06-09					anthropic.md:75
+claude-fable-5-1	anthropic	no announced day		2027-09-01					anthropic.md:73
+claude-fable-5-2	anthropic	no announced day		2027-11-09					anthropic.md:71
+claude-haiku-4-5-20251001	anthropic	no announced day		2026-10-15					anthropic.md:95
+claude-haiku-5-5	anthropic	no announced day		2027-10-07					anthropic.md:94
+claude-instant-1.0	anthropic	no longer answered	2024-11-06						anthropic.md:249
+claude-instant-1.1	anthropic	no longer answered	2024-11-06						anthropic.md:250
+claude-instant-1.2	anthropic	no longer answered	2024-11-06						anthropic.md:251
+claude-mythos-5	anthropic	no announced day		2027-06-09					anthropic.md:76
+claude-mythos-5-1	anthropic	no announced day		2027-09-01					anthropic.md:74
+claude-mythos-5-2	anthropic	no announced day		2027-11-09					anthropic.md:72
+claude-mythos-preview	anthropic	no announced day							anthropic.md:77
+claude-opus-4-1-20250805	anthropic	no longer answered	2026-08-05						anthropic.md:85
+claude-opus-4-20250514	anthropic	no longer answered	2026-06-15						anthropic.md:86
+claude-opus-4-5	anthropic	a day to come	2027-01-22						anthropic.md:111 (day of line 109)
+claude-opus-4-5-20251101	anthropic	a day to come	2027-01-22						anthropic.md:84
+claude-opus-4-6	anthropic	no announced day		2027-02-05					anthropic.md:83
+claude-opus-4-7	anthropic	no announced day		2027-04-16					anthropic.md:82
+claude-opus-4-8	anthropic	no announced day		2027-05-28					anthropic.md:81
+claude-opus-5	anthropic	no announced day		2027-07-24					anthropic.md:80
+claude-opus-5-5	anthropic	no announced day		2027-09-22					anthropic.md:79
+claude-opus-5-6	anthropic	no announced day		2027-12-21					anthropic.md:78
+claude-sonnet-4-20250514	anthropic	no longer answered	2026-06-15						anthropic.md:92
+claude-sonnet-4-5	anthropic	no longer answered	2026-11-30						anthropic.md:129 (day of line 127)
+claude-sonnet-4-5-20250929	anthropic	no longer answered	2026-11-30						anthropic.md:91
+claude-sonnet-4-6	anthropic	no announced day		2027-02-17					anthropic.md:90
+claude-sonnet-5	anthropic	no announced day		2027-06-30					anthropic.md:89
+claude-sonnet-5-5	anthropic	no announced day		2027-09-28					anthropic.md:88
+claude-sonnet-5-6	anthropic	no announced day		2027-12-21					anthropic.md:87
+c4ai-aya-expanse-8b	cohere	no longer answered	2026-04-04						cohere.md:65
+c4ai-aya-vision-8b	cohere	no longer answered	2026-04-04						cohere.md:66
+embed-english-light-v2.0	cohere	no longer answered	2026-04-04						cohere.md:63
+embed-english-v2.0	cohere	no longer answered	2026-04-04						cohere.md:62
+embed-multilingual-v2.0	cohere	no longer answered	2026-04-04						cohere.md:64
+rerank-english-v2.0	cohere	no longer answered	2025-04-30						cohere.md:132
+rerank-multilingual-v2.0	cohere	no longer answered	2025-04-30						cohere.md:133
+antigravity-preview-05-2026	google	no longer answered	2026-10-05				yes	no	google.md:3222
+antigravity-preview-09-2026	google	no announced day					yes	yes	google.md:3115
+deep-research-max-preview-04-2026	google	no announced day					yes	yes	google.md:3151
+deep-research-preview-04-2026	google	no announced day					yes	yes	google.md:3133
+deep-research-pro-preview-12-2025	google	no longer answered	2026-10-23				yes	no	google.md:3200
+embedding-001	google	no longer answered	2025-10-30				yes	no	google.md:1785
+embedding-gecko-001	google	no longer answered	2025-10-30				yes	no	google.md:1807
+gemini-2.0-flash	google	no longer answered	2026-06-01				yes	no	google.md:1002
+gemini-2.0-flash-001	google	no longer answered	2026-06-01				yes	no	google.md:1024
+gemini-2.0-flash-lite	google	no longer answered	2026-06-01				yes	no	google.md:1046
+gemini-2.0-flash-lite-001	google	no longer answered	2026-06-01				yes	no	google.md:1068
+gemini-2.0-flash-lite-preview	google	no longer answered	2025-12-09				yes	no	google.md:1090
+gemini-2.0-flash-lite-preview-02-05	google	no longer answered	2025-12-09				yes	no	google.md:1112
+gemini-2.0-flash-live-001	google	no longer answered	2025-12-09				yes	no	google.md:1471
+gemini-2.0-flash-preview-image-generation	google	no longer answered	2025-11-14				yes	no	google.md:2105
+gemini-2.5-computer-use-preview-10-2025	google	no longer answered	2026-07-28				yes	no	google.md:696
+gemini-2.5-flash	google	answered by another model	2026-12-01		gemini-3.5-flash-lite	2026-12-01	yes	no	google.md:881
+gemini-2.5-flash-image	google	a day to come	2027-03-15				yes	yes	google.md:1986
+gemini-2.5-flash-image-preview	google	no longer answered	2026-01-15				yes	no	google.md:2083
+gemini-2.5-flash-lite	google	no announced day					yes	yes	google.md:832
+gemini-2.5-flash-lite-preview-09-2025	google	no longer answered	2026-03-31				yes	no	google.md:903
+gemini-2.5-flash-native-audio-preview-12-2025	google	a day to come	2027-03-31				yes	yes	google.md:1396
+gemini-2.5-flash-preview-05-20	google	no longer answered	2025-11-18				yes	no	google.md:925
+gemini-2.5-flash-preview-09-2025	google	no longer answered	2026-02-17				yes	no	google.md:947
+gemini-2.5-flash-preview-tts	google	a day to come	2027-01-30				yes	yes	google.md:1595
+gemini-2.5-pro	google	answered by another model	2026-12-01		gemini-3.8-flash	2026-12-01	yes	no	google.md:674
+gemini-2.5-pro-preview-03-25	google	no longer answered	2025-12-02				yes	no	google.md:718
+gemini-2.5-pro-preview-05-06	google	no longer answered	2025-12-02				yes	no	google.md:740
+gemini-2.5-pro-preview-06-05	google	no longer answered	2025-12-02				yes	no	google.md:762
+gemini-2.5-pro-preview-tts	google	a day to come	2027-01-30				yes	yes	google.md:1617
+gemini-3-flash-preview	google	no announced day					yes	yes	google.md:531
+gemini-3-pro-image	google	no announced day					yes	yes	google.md:1968
+gemini-3-pro-image-preview	google	no longer answered	2026-06-25				yes	no	google.md:2061
+gemini-3-pro-preview	google	no longer answered	2026-03-09				yes	no	google.md:584
+gemini-3.1-flash-image	google	no announced day					yes	yes	google.md:1946
+gemini-3.1-flash-image-preview	google	no longer answered	2026-06-25				yes	no	google.md:2039
+gemini-3.1-flash-lite	google	a day to come	2027-05-07				yes	yes	google.md:438
+gemini-3.1-flash-lite-image	google	no announced day					yes	yes	google.md:1928
+gemini-3.1-flash-lite-preview	google	no longer answered	2026-05-25				yes	no	google.md:606
+gemini-3.1-flash-live-preview	google	no announced day					yes	yes	google.md:1374
+gemini-3.1-flash-tts-preview	google	a day to come	2027-01-30				yes	yes	google.md:491
+gemini-3.1-pro-preview	google	no announced day					yes	yes	google.md:513
+gemini-3.5-flash	google	answered by another model			gemini-3.6-flash	2026-10-08	yes	no	google.md:416; google-changelog.md:629
+gemini-3.5-flash-lite	google	no announced day					yes	yes	google.md:398
+gemini-3.5-live-translate-preview	google	no announced day					yes	yes	google.md:1352
+gemini-3.5-transcribe	google	no announced day					yes	yes	google.md:1542
+gemini-3.5-transcribe-live	google	no announced day					yes	yes	google.md:1299
+gemini-3.6-flash	google	no announced day					yes	yes	google.md:380
+gemini-3.7-flash	google	answered by another model			gemini-3.8-flash	2026-10-08	yes	no	google.md:358; google-changelog.md:621
+gemini-3.8-flash	google	no announced day					yes	yes	google.md:340
+gemini-3.8-flash-lite-tts	google	no announced day					yes	yes	google.md:278
+gemini-3.8-flash-tts	google	no announced day					yes	yes	google.md:260
+gemini-3.8-live	google	no announced day					yes	yes	google.md:296
+gemini-3.8-live-extended-thinking	google	no announced day					yes	yes	google.md:318
+gemini-4-argon	google	answered by another model	2026-12-15		gemini-4-carbon	2026-12-15	yes	no	google.md:207
+gemini-4-carbon	google	no announced day					yes	yes	google.md:158
+gemini-4-hydrogen	google	no announced day					yes	yes	google.md:140
+gemini-4-live	google	no announced day					yes	yes	google.md:86
+gemini-4-live-translate	google	no announced day					yes	yes	google.md:104
+gemini-4-neon	google	no announced day					yes	yes	google.md:122
+gemini-decision-1	google	no announced day					yes	yes	google.md:3064
+gemini-decision-2	google	no announced day					yes	yes	google.md:3046
+gemini-embedding-001	google	a day to come	2028-05-14				yes	yes	google.md:1688
+gemini-embedding-2	google	no announced day					yes	yes	google.md:1670
+gemini-embedding-2-preview	google	answered by another model	2026-11-06		gemini-embedding-2	2026-11-06	yes	no	google.md:1741
+gemini-embedding-exp	google	no longer answered	2025-10-30				yes	no	google.md:1825
+gemini-embedding-exp-03-07	google	no longer answered	2025-10-30				yes	no	google.md:1843
+gemini-helium	google	no announced day					yes	yes	google.md:68
+gemini-live-1	google	no announced day					yes	yes	google.md:1165
+gemini-live-2.5-flash-preview	google	no longer answered	2025-12-09				yes	no	google.md:1449
+gemini-live-duplex-1	google	no announced day					yes	yes	google.md:1183
+gemini-nano-banana-2.1	google	no announced day					yes	yes	google.md:1910
+gemini-nano-banana-3	google	no announced day					yes	yes	google.md:1892
+gemini-omni-1.1-flash	google	answered by another model	2026-12-10		gemini-omni-1.2-flash	2026-12-10	yes	no	google.md:2585
+gemini-omni-1.2-flash	google	no announced day					yes	yes	google.md:2536
+gemini-omni-flash-preview	google	no longer answered	2026-10-22				yes	no	google.md:2609
+gemini-robotics-er-1.5-preview	google	no longer answered	2026-04-30				yes	no	google.md:2993
+gemini-robotics-er-1.6-preview	google	no longer answered	2026-08-31				yes	no	google.md:2971
+gemini-robotics-er-2-preview	google	no announced day					yes	yes	google.md:2904
+gemini-robotics-er-2-streaming-preview	google	no announced day					yes	no	google.md:2922
+gemini-transcribe-1	google	no announced day					yes	yes	google.md:1524
+gemini-transcribe-live-1	google	no announced day					yes	yes	google.md:1201
+genie-4	google	no announced day					yes	yes	google.md:2662
+imagen-3.0-generate-002	google	no longer answered	2025-11-10				yes	no	google.md:2270
+imagen-4.0-fast-generate-001	google	no longer answered	2026-08-17				yes	no	google.md:2204
+imagen-4.0-generate-001	google	no longer answered	2026-08-17				yes	no	google.md:2160
+imagen-4.0-generate-preview-06-06	google	no longer answered	2026-02-17				yes	no	google.md:2226
+imagen-4.0-ultra-generate-001	google	no longer answered	2026-08-17				yes	no	google.md:2182
+imagen-4.0-ultra-generate-preview-06-06	google	no longer answered	2026-02-17				yes	no	google.md:2248
+lyria-3-clip-preview	google	no announced day					yes	yes	google.md:2778
+lyria-3-pro-preview	google	no announced day					yes	yes	google.md:2796
+lyria-3.5	google	no announced day					yes	yes	google.md:2729
+lyria-4	google	no announced day					yes	yes	google.md:2711
+lyria-realtime-exp	google	no longer answered	2026-12-15				yes	no	google.md:2849
+text-embedding-004	google	no longer answered	2026-01-14				yes	no	google.md:1763
+v1beta	google	no announced day					yes	yes	google.md:1183
+veo-2.0-generate-001	google	no longer answered	2026-06-30				yes	no	google.md:2438
+veo-3.0-fast-generate-001	google	no longer answered	2026-06-30				yes	no	google.md:2414
+veo-3.0-fast-generate-preview	google	no longer answered	2025-11-12				yes	no	google.md:2483
+veo-3.0-generate-001	google	no longer answered	2026-06-30				yes	no	google.md:2391
+veo-3.0-generate-preview	google	no longer answered	2025-11-12				yes	no	google.md:2461
+veo-3.1-fast-generate-preview	google	no longer answered	2026-10-22				yes	no	google.md:2369
+veo-3.1-generate-preview	google	no longer answered	2026-10-22				yes	no	google.md:2347
+veo-3.1-lite-generate-preview	google	no longer answered	2026-10-22				yes	no	google.md:2325
+codestral-2405	mistral	no longer answered	2025-06-16						mistral.md:140
+codestral-2501	mistral	no longer answered	2025-11-30						mistral.md:130
+codestral-2508	mistral	a day to come	2026-12-31						mistral.md:98
+codestral-latest	mistral	a day to come	2026-12-31						mistral.md:98
+devstral-2512	mistral	no longer answered	2026-07-31						mistral.md:111
+devstral-latest	mistral	no longer answered	2026-07-31						mistral.md:111
+devstral-medium-2507	mistral	no longer answered	2026-05-31						mistral.md:120
+devstral-medium-latest	mistral	no longer answered	2026-07-31						mistral.md:111
+devstral-small-2505	mistral	no longer answered	2025-11-30						mistral.md:133
+devstral-small-2507	mistral	no longer answered	2026-05-31						mistral.md:121
+devstral-small-latest	mistral	no longer answered	2026-03-31						mistral.md:124
+glm-5-2	mistral	no longer answered	2026-10-31						mistral.md:106
+labs-devstral-small-2512	mistral	no longer answered	2026-03-31						mistral.md:124
+labs-leanstral-1-5	mistral	no longer answered	2026-09-30						mistral.md:105
+labs-leanstral-2603	mistral	no longer answered	2026-06-30						mistral.md:112
+labs-mistral-small-creative	mistral	no longer answered	2026-04-30						mistral.md:116
+magistral-medium-2506	mistral	no longer answered	2025-11-30						mistral.md:134
+magistral-medium-2507	mistral	no longer answered	2025-11-30						mistral.md:136
+magistral-medium-2509	mistral	no longer answered	2026-07-31						mistral.md:110
+magistral-medium-latest	mistral	no longer answered	2026-07-31						mistral.md:110
+magistral-small-2506	mistral	no longer answered	2025-11-30						mistral.md:135
+magistral-small-2507	mistral	no longer answered	2025-11-30						mistral.md:137
+magistral-small-2509	mistral	no longer answered	2026-07-31						mistral.md:114
+magistral-small-latest	mistral	no longer answered	2026-07-31						mistral.md:114
+ministral-3b-2410	mistral	no longer answered	2025-12-31						mistral.md:126
+ministral-8b-2410	mistral	no longer answered	2025-12-31						mistral.md:127
+mistral-large-2402	mistral	no longer answered	2025-06-16						mistral.md:146
+mistral-large-2407	mistral	no longer answered	2025-03-30						mistral.md:149
+mistral-large-2411	mistral	no longer answered	2026-05-31						mistral.md:118
+mistral-large-2512	mistral	a day to come	2027-04-30						mistral.md:99
+mistral-medium-2312	mistral	no longer answered	2025-06-16						mistral.md:143
+mistral-medium-2505	mistral	no longer answered	2026-08-31						mistral.md:108
+mistral-medium-2508	mistral	no longer answered	2026-08-31						mistral.md:109
+mistral-medium-3-5	mistral	a day to come	2027-04-30						mistral.md:103
+mistral-medium-latest	mistral	a day to come	2027-04-30						mistral.md:103
+mistral-moderation-2411	mistral	no longer answered	2026-06-30						mistral.md:115
+mistral-ocr-2503	mistral	no longer answered	2025-12-31						mistral.md:128
+mistral-ocr-2505	mistral	no longer answered	2026-05-31						mistral.md:119
+mistral-ocr-4-0	mistral	no longer answered	2026-09-30						mistral.md:104
+mistral-saba-2502	mistral	no longer answered	2025-09-30						mistral.md:138
+mistral-saba-latest	mistral	no longer answered	2025-09-30						mistral.md:138
+mistral-small-2402	mistral	no longer answered	2025-06-16						mistral.md:145
+mistral-small-2409	mistral	no longer answered	2025-11-30						mistral.md:129
+mistral-small-2501	mistral	no longer answered	2025-11-30						mistral.md:131
+mistral-small-2503	mistral	no longer answered	2025-11-30						mistral.md:132
+mistral-small-2506	mistral	no longer answered	2026-07-31						mistral.md:113
+open-codestral-mamba	mistral	no longer answered	2025-06-06						mistral.md:139
+open-mistral-7b	mistral	no longer answered	2025-03-30						mistral.md:148
+open-mistral-nemo	mistral	no longer answered	2026-07-31						mistral.md:107
+open-mistral-nemo-2407	mistral	no longer answered	2026-07-31						mistral.md:107
+open-mixtral-8x22b	mistral	no longer answered	2025-03-30						mistral.md:147
+open-mixtral-8x7b	mistral	no longer answered	2025-03-30						mistral.md:142
+pixtral-12b-2409	mistral	no longer answered	2025-12-31						mistral.md:125
+pixtral-large-2411	mistral	no longer answered	2026-05-31						mistral.md:117
+pixtral-large-latest	mistral	no longer answered	2026-05-31						mistral.md:117
+voxtral-mini-2507	mistral	no longer answered	2026-05-31						mistral.md:123
+voxtral-mini-2602	mistral	a day to come	2027-04-30						mistral.md:100
+voxtral-mini-latest	mistral	a day to come	2027-04-30						mistral.md:100
+voxtral-mini-realtime-latest	mistral	a day to come	2027-04-30						mistral.md:101
+voxtral-mini-transcribe-realtime-2602	mistral	a day to come	2027-04-30						mistral.md:101
+voxtral-mini-tts-2603	mistral	a day to come	2027-04-30						mistral.md:102
+zai-glm-5-2	mistral	no longer answered	2026-10-31						mistral.md:106
+ada	openai	no longer answered	2024-01-04						openai.md:250
+babbage	openai	no longer answered	2024-01-04						openai.md:251
+babbage-002	openai	no longer answered	2026-09-28						openai.md:184
+chatgpt-4o-latest	openai	no longer answered	2026-02-17						openai.md:221
+chatgpt-image-latest	openai	no longer answered	2026-12-01						openai.md:166
+code-cushman-001	openai	no longer answered	2023-03-23						openai.md:281
+code-cushman-002	openai	no longer answered	2023-03-23						openai.md:280
+code-davinci-001	openai	no longer answered	2023-03-23						openai.md:279
+code-davinci-002	openai	no longer answered	2024-01-04						openai.md:254
+code-davinci-edit-001	openai	no longer answered	2024-01-04						openai.md:256
+code-search-ada-code-001	openai	no longer answered	2024-01-04						openai.md:265
+code-search-ada-text-001	openai	no longer answered	2024-01-04						openai.md:266
+code-search-babbage-code-001	openai	no longer answered	2024-01-04						openai.md:270
+code-search-babbage-text-001	openai	no longer answered	2024-01-04						openai.md:271
+codex-mini-latest	openai	no longer answered	2026-02-12						openai.md:222
+computer-use-preview	openai	no longer answered	2026-07-23						openai.md:196
+computer-use-preview-2025-03-11	openai	no longer answered	2026-07-23						openai.md:196
+curie	openai	no longer answered	2024-01-04						openai.md:252
+dall-e-2	openai	no longer answered	2026-05-12						openai.md:210
+dall-e-3	openai	no longer answered	2026-05-12						openai.md:211
+davinci	openai	no longer answered	2024-01-04						openai.md:253
+davinci-002	openai	no longer answered	2026-09-28						openai.md:185
+ft-o4-mini-2025-04-16	openai	no longer answered	2026-10-23						openai.md:180
+gpt-3.5-turbo	openai	no longer answered	2026-10-23						openai.md:170
+gpt-3.5-turbo-0125	openai	no longer answered	2026-10-23						openai.md:170
+gpt-3.5-turbo-0301	openai	no longer answered	2024-09-13						openai.md:241
+gpt-3.5-turbo-0613	openai	no longer answered	2024-09-13						openai.md:239
+gpt-3.5-turbo-1106	openai	no longer answered	2026-09-28						openai.md:186
+gpt-3.5-turbo-16k-0613	openai	no longer answered	2024-09-13						openai.md:240
+gpt-3.5-turbo-completions	openai	no longer answered	2026-10-23						openai.md:170
+gpt-3.5-turbo-instruct	openai	no longer answered	2026-09-28						openai.md:183
+gpt-4	openai	no longer answered	2026-10-23						openai.md:171
+gpt-4-0125-preview	openai	no longer answered	2026-03-26						openai.md:220
+gpt-4-0314	openai	no longer answered	2026-03-26						openai.md:219
+gpt-4-0613	openai	no longer answered	2026-10-23						openai.md:171
+gpt-4-0613-completions	openai	no longer answered	2026-10-23						openai.md:171
+gpt-4-1106-preview	openai	no longer answered	2026-10-23						openai.md:172
+gpt-4-1106-vision-preview	openai	no longer answered	2024-12-06						openai.md:236
+gpt-4-32k	openai	no longer answered	2025-06-06						openai.md:231
+gpt-4-32k-0314	openai	no longer answered	2025-06-06						openai.md:233
+gpt-4-32k-0613	openai	no longer answered	2025-06-06						openai.md:232
+gpt-4-completions	openai	no longer answered	2026-10-23						openai.md:171
+gpt-4-turbo	openai	no longer answered	2026-10-23						openai.md:173
+gpt-4-turbo-2024-04-09	openai	no longer answered	2026-10-23						openai.md:173
+gpt-4-turbo-completions	openai	no longer answered	2026-10-23						openai.md:173
+gpt-4-turbo-preview	openai	no longer answered	2026-03-26						openai.md:220
+gpt-4-turbo-preview-completions	openai	no longer answered	2026-03-26						openai.md:220
+gpt-4-vision-preview	openai	no longer answered	2024-12-06						openai.md:235
+gpt-4.1	openai	a day to come	2027-01-14						openai.md:35
+gpt-4.1-2025-04-14	openai	a day to come	2027-01-14						openai.md:35
+gpt-4.1-mini	openai	a day to come	2027-01-14						openai.md:36
+gpt-4.1-mini-2025-04-14	openai	a day to come	2027-01-14						openai.md:36
+gpt-4.1-nano	openai	no longer answered	2026-10-23						openai.md:174
+gpt-4.1-nano-2025-04-14	openai	no longer answered	2026-10-23						openai.md:174
+gpt-4.5-preview	openai	no longer answered	2025-07-14						openai.md:230
+gpt-4o	openai	a day to come	2027-01-14						openai.md:33
+gpt-4o-2024-05-13	openai	no longer answered	2026-10-23						openai.md:175
+gpt-4o-2024-08-06	openai	a day to come	2027-01-14						openai.md:33
+gpt-4o-2024-11-20	openai	a day to come	2027-01-14						openai.md:33
+gpt-4o-audio	openai	a day to come	2027-01-20						openai.md:39
+gpt-4o-audio-preview	openai	no longer answered	2026-05-07						openai.md:217
+gpt-4o-audio-preview-2024-10-01	openai	no longer answered	2025-10-10						openai.md:228
+gpt-4o-mini	openai	a day to come	2027-01-14						openai.md:34
+gpt-4o-mini-2024-07-18	openai	a day to come	2027-01-14						openai.md:34
+gpt-4o-mini-audio	openai	a day to come	2027-01-20						openai.md:44
+gpt-4o-mini-audio-preview	openai	no longer answered	2026-05-07						openai.md:218
+gpt-4o-mini-realtime	openai	a day to come	2027-01-20						openai.md:43
+gpt-4o-mini-realtime-preview	openai	no longer answered	2026-05-07						openai.md:216
+gpt-4o-mini-search-preview-2025-03-11	openai	no longer answered	2026-07-23						openai.md:197
+gpt-4o-mini-transcribe	openai	a day to come	2027-02-26						openai.md:50
+gpt-4o-mini-transcribe-2025-03-20	openai	a day to come	2027-01-20						openai.md:45
+gpt-4o-mini-transcribe-2025-12-15	openai	a day to come	2027-02-26						openai.md:50
+gpt-4o-mini-tts	openai	a day to come	2027-01-06						openai.md:32
+gpt-4o-mini-tts-2025-03-20	openai	a day to come	2027-01-06						openai.md:32
+gpt-4o-mini-tts-2025-12-15	openai	a day to come	2027-01-06						openai.md:32
+gpt-4o-realtime	openai	a day to come	2027-01-20						openai.md:40
+gpt-4o-realtime-preview	openai	no longer answered	2026-05-07						openai.md:213
+gpt-4o-realtime-preview-2024-10-01	openai	no longer answered	2025-10-10						openai.md:227
+gpt-4o-realtime-preview-2024-12-17	openai	no longer answered	2026-05-07						openai.md:215
+gpt-4o-realtime-preview-2025-06-03	openai	no longer answered	2026-05-07						openai.md:214
+gpt-4o-search-preview-2025-03-11	openai	no longer answered	2026-07-23						openai.md:198
+gpt-4o-transcribe	openai	a day to come	2027-02-26						openai.md:49
+gpt-4o-transcribe-diarize	openai	a day to come	2027-02-26						openai.md:51
+gpt-5	openai	no longer answered	2026-12-11						openai.md:158
+gpt-5-2025-08-07	openai	no longer answered	2026-12-11						openai.md:158
+gpt-5-chat-latest	openai	no longer answered	2026-07-23						openai.md:199
+gpt-5-codex	openai	no longer answered	2026-07-23						openai.md:200
+gpt-5-mini	openai	no longer answered	2026-12-11						openai.md:159
+gpt-5-mini-2025-08-07	openai	no longer answered	2026-12-11						openai.md:159
+gpt-5-nano	openai	no longer answered	2026-12-11						openai.md:160
+gpt-5-nano-2025-08-07	openai	no longer answered	2026-12-11						openai.md:160
+gpt-5-pro	openai	no longer answered	2026-12-11						openai.md:161
+gpt-5-pro-2025-10-06	openai	no longer answered	2026-12-11						openai.md:161
+gpt-5.1	openai	a day to come	2027-04-01						openai.md:54
+gpt-5.1-2025-11-13	openai	a day to come	2027-04-01						openai.md:54
+gpt-5.1-chat-latest	openai	no longer answered	2026-07-23						openai.md:201
+gpt-5.1-codex	openai	no longer answered	2026-07-23						openai.md:202
+gpt-5.1-codex-max	openai	no longer answered	2026-07-23						openai.md:203
+gpt-5.1-codex-mini	openai	no longer answered	2026-07-23						openai.md:204
+gpt-5.2-chat-latest	openai	no longer answered	2026-08-10						openai.md:194
+gpt-5.2-codex	openai	no longer answered	2026-07-23						openai.md:209
+gpt-5.3-chat-latest	openai	no longer answered	2026-08-10						openai.md:195
+gpt-5.3-codex	openai	a day to come	2027-04-01						openai.md:52
+gpt-5.4-cyber	openai	no longer answered	2026-10-01						openai.md:182
+gpt-5.4-nano	openai	a day to come	2027-04-01						openai.md:53
+gpt-5.4-nano-2026-03-17	openai	a day to come	2027-04-01						openai.md:53
+gpt-5.5-cyber-preview	openai	a day to come	2027-02-01						openai.md:46
+gpt-audio	openai	a day to come	2027-01-20						openai.md:38
+gpt-audio-2025-08-28	openai	a day to come	2027-01-20						openai.md:38
+gpt-audio-mini	openai	a day to come	2027-01-20						openai.md:42
+gpt-audio-mini-2025-10-06	openai	no longer answered	2026-07-23						openai.md:205
+gpt-audio-mini-2025-12-15	openai	a day to come	2027-01-20						openai.md:42
+gpt-image-1	openai	no longer answered	2026-10-23						openai.md:176
+gpt-image-1-mini	openai	no longer answered	2026-12-01						openai.md:164
+gpt-image-1.5	openai	no longer answered	2026-12-01						openai.md:165
+gpt-image-1.5-2025-12-16	openai	no longer answered	2026-12-01						openai.md:165
+gpt-image-2	openai	a day to come	2027-02-10						openai.md:47
+gpt-image-2-2026-04-21	openai	a day to come	2027-02-10						openai.md:47
+gpt-live-1	openai	a day to come	2027-06-01						openai.md:56
+gpt-realtime	openai	a day to come	2027-01-20						openai.md:37
+gpt-realtime-2	openai	a day to come	2027-06-01						openai.md:55
+gpt-realtime-2025-08-28	openai	a day to come	2027-01-20						openai.md:37
+gpt-realtime-mini	openai	a day to come	2027-01-20						openai.md:41
+gpt-realtime-mini-2025-10-06	openai	no longer answered	2026-07-23						openai.md:206
+gpt-realtime-mini-2025-12-15	openai	a day to come	2027-01-20						openai.md:41
+o1	openai	no longer answered	2026-10-23						openai.md:177
+o1-2024-12-17	openai	no longer answered	2026-10-23						openai.md:177
+o1-mini	openai	no longer answered	2025-10-27						openai.md:226
+o1-preview	openai	no longer answered	2025-07-28						openai.md:229
+o1-pro	openai	no longer answered	2026-10-23						openai.md:178
+o1-pro-2025-03-19	openai	no longer answered	2026-10-23						openai.md:178
+o3	openai	no longer answered	2026-12-11						openai.md:162
+o3-2025-04-16	openai	no longer answered	2026-12-11						openai.md:162
+o3-deep-research	openai	no longer answered	2026-07-23						openai.md:207
+o3-deep-research-2025-06-26	openai	no longer answered	2026-07-23						openai.md:207
+o3-mini	openai	no longer answered	2026-10-23						openai.md:179
+o3-mini-2025-01-31	openai	no longer answered	2026-10-23						openai.md:179
+o3-pro	openai	no longer answered	2026-12-11						openai.md:163
+o3-pro-2025-06-10	openai	no longer answered	2026-12-11						openai.md:163
+o4-mini	openai	no longer answered	2026-10-23						openai.md:181
+o4-mini-2025-04-16	openai	no longer answered	2026-10-23						openai.md:181
+o4-mini-deep-research	openai	no longer answered	2026-07-23						openai.md:208
+o4-mini-deep-research-2025-06-26	openai	no longer answered	2026-07-23						openai.md:208
+sora-2	openai	no longer answered	2026-09-24						openai.md:188
+sora-2-2025-10-06	openai	no longer answered	2026-09-24						openai.md:190
+sora-2-2025-12-08	openai	no longer answered	2026-09-24						openai.md:191
+sora-2-pro	openai	no longer answered	2026-09-24						openai.md:189
+sora-2-pro-2025-10-06	openai	no longer answered	2026-09-24						openai.md:192
+text-ada-001	openai	no longer answered	2024-01-04						openai.md:244
+text-babbage-001	openai	no longer answered	2024-01-04						openai.md:245
+text-curie-001	openai	no longer answered	2024-01-04						openai.md:246
+text-davinci-001	openai	no longer answered	2024-01-04						openai.md:247
+text-davinci-002	openai	no longer answered	2024-01-04						openai.md:248
+text-davinci-003	openai	no longer answered	2024-01-04						openai.md:249
+text-davinci-edit-001	openai	no longer answered	2024-01-04						openai.md:255
+text-moderation-007	openai	no longer answered	2025-10-27						openai.md:223
+text-moderation-latest	openai	no longer answered	2025-10-27						openai.md:225
+text-moderation-stable	openai	no longer answered	2025-10-27						openai.md:224
+text-search-ada-doc-001	openai	no longer answered	2024-01-04						openai.md:263
+text-search-ada-query-001	openai	no longer answered	2024-01-04						openai.md:264
+text-search-babbage-doc-001	openai	no longer answered	2024-01-04						openai.md:268
+text-search-babbage-query-001	openai	no longer answered	2024-01-04						openai.md:269
+text-search-curie-doc-001	openai	no longer answered	2024-01-04						openai.md:273
+text-search-curie-query-001	openai	no longer answered	2024-01-04						openai.md:274
+text-search-davinci-doc-001	openai	no longer answered	2024-01-04						openai.md:276
+text-search-davinci-query-001	openai	no longer answered	2024-01-04						openai.md:277
+text-similarity-ada-001	openai	no longer answered	2024-01-04						openai.md:262
+text-similarity-babbage-001	openai	no longer answered	2024-01-04						openai.md:267
+text-similarity-curie-001	openai	no longer answered	2024-01-04						openai.md:272
+text-similarity-davinci-001	openai	no longer answered	2024-01-04						openai.md:275
+tts-1	openai	a day to come	2027-01-06						openai.md:30
+tts-1-hd	openai	a day to come	2027-01-06						openai.md:31
+whisper-1	openai	a day to come	2027-02-26						openai.md:48
