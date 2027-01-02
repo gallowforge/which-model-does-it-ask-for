@@ -4,7 +4,7 @@ Of 32 popular Python packages whose own example asks for a model, 13 ask for one
 
 **The chart:** [one sheet, PDF](public/which-model-does-it-ask-for.pdf). Reference chart, not peer reviewed.
 
-![13 of 32 popular Python packages ask, in their own example, for a model that is gone or about to stop](public/social.png)
+![13 of the 32 packages that sent a model's name ask for one that is gone or about to stop. 170 were tried.](public/social.png)
 
 ## The 13 packages
 
