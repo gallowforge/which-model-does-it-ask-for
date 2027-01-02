@@ -1,6 +1,6 @@
 # Which model does it ask for?
 
-Of 32 popular Python packages whose own example asks for a model, 13 ask for one that is gone or stops by 14 January 2027. Each example was run as published, in a sandbox without a network, and the request it sent was recorded.
+Of 32 popular Python packages whose own example asks for a model, 13 ask for one that is gone or stops by 14 January 2027. We tried 170 packages, taken by rule from the 15,000 most downloaded on PyPI. The other 138 gave no request with a model, and the count says nothing about them. We read the providers' pages and called no provider: for 9 of the 13 the page lists the model as shut down, for the other 4 as shutting down on 14 January 2027. Each example was run as published, in a sandbox without a network, and the request it sent was recorded.
 
 **The chart:** [one sheet, PDF](public/which-model-does-it-ask-for.pdf). Reference chart, not peer reviewed.
 
