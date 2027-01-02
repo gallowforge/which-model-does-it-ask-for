@@ -2,7 +2,7 @@
 
 Of 32 popular Python packages whose own example asks for a model, 13 ask for one that is gone or stops by 14 January 2027. We tried 170 packages, taken by rule from the 15,000 most downloaded on PyPI. The other 138 gave no request with a model, and the count says nothing about them. We read the providers' pages and called no provider: for 9 of the 13 the page lists the model as shut down, for the other 4 as shutting down on 14 January 2027. Each example was run as published, in a sandbox without a network, and the request it sent was recorded.
 
-**The chart:** [one sheet, PDF](public/which-model-does-it-ask-for.pdf). Reference chart, not peer reviewed.
+**The chart:** [one sheet, PDF](public/which-model-does-it-ask-for.pdf). Reference chart, not peer reviewed. This is version 1.1; [what was corrected](CHANGES.md).
 
 ![13 of the 32 packages that sent a model's name ask for one that is gone or about to stop. 170 were tried.](public/social.png)
 
@@ -73,6 +73,7 @@ It unpacks the records of both runs, joins them with the providers' days, works 
 | `harness/` | the sandbox, the server that records, the programs that install, run and count |
 | `tests/` | planted cases with known answers, and the second counts |
 | `page/`, `paper-kit/` | the page, and the kit it is drawn with |
+| `CHANGES.md` | what was corrected after version 1.0 |
 | `SHA256SUMS` | the hash of every file: `sha256sum -c SHA256SUMS` |
 
 By Ali Husain, [gallowforge.dev](https://gallowforge.dev/). Code: MIT (`LICENSE-CODE.txt`). Text, data and figures: CC BY 4.0 (`LICENSE-TEXT.txt`). To cite: `CITATION.cff`.
