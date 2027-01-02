@@ -29,7 +29,7 @@ Of 32 popular Python packages whose own example asks for a model, 13 ask for one
 
 "example": the model stands in the package's own example. "default": it was sent without being named there, as written or after the name was taken out. `langchain-openai` is on the list for its default alone; its example names newer models.
 
-**What to do:** name the model yourself and write its shutdown day beside it. Try the replacement before that day; it may refuse settings that the old model took.
+**What to do:** name the model yourself and write its shutdown day beside it. Before you copy a name from an example, look it up on the provider's shutdown list: for 12 of the 13 the old name stands in the package's own example. Try the replacement before the shutdown day; it may refuse settings that the old model took.
 
 ## What stands beside the number
 
