@@ -38,7 +38,7 @@ M, PW = 30, 595.28; y, m, d = map(int, W.DATE.split("-"))
 #block(below: 3.5pt)[{" #h(9pt) ".join(keys)}]
 #block(below: 12pt)[{typ(READ)}]
 #grid(columns: (1fr, 1fr, 1.1fr), column-gutter: 16pt, {", ".join("[" + " ".join(block(NOTES[i]) for i in col) + "]" for col in W.COLUMNS)})
-#place(bottom, text(size: 7.2pt, fill: rgb("#5a6370"))[Ali Husain · gallowforge.dev · {W.DATE_LONG} · {W.STATE}])
+#place(bottom, text(size: 7.2pt, fill: rgb("#5a6370"))[Ali Husain · gallowforge.dev · {W.DATE_LONG} · {W.STATE} · {W.VERSION}])
 ''')
 pdf = OUT / f"{W.SLUG}.pdf"
 subprocess.run([tool("typst"), "compile", "--ignore-system-fonts", "--font-path", str(KIT / "fonts/print"), "--creation-timestamp", "1798502400", str(work / "sheet.typ"), str(pdf)], check=True)

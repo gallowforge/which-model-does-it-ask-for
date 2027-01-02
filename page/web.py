@@ -58,7 +58,7 @@ def write(out, D, sub, about, credit, notes, kit, alt):
                 f'<p>Released on {short(p["released"])}. The example is from {source}.{" Already run while the method was built." if p["known"] else ""}</p></div></details>')
     order = lambda g: sorted((p for p in D["packages"] if p["group"] == g), key=lambda p: (["gone", "stops", "other"].index(p["kind"]), p["name"])); N = D["numbers"]
     keys = "".join(f'<li>{q.svg(" aria-hidden=\"true\"")}{esc(w)}</li>' for q, w in legend())
-    body = (f'<header class="wrap post-head"><p class="sect-no">Reference chart</p><h1>{W.TITLE}</h1><p class="sub">{esc(sub)}</p><p class="dated"><time datetime="{W.DATE}">{W.DATE_LONG}</time></p><p class="credit">{link(credit[1])}</p></header>'
+    body = (f'<header class="wrap post-head"><p class="sect-no">Reference chart</p><h1>{W.TITLE}</h1><p class="sub">{esc(sub)}</p><p class="dated"><time datetime="{W.DATE}">{W.DATE_LONG}</time> · {W.VERSION}</p><p class="credit">{link(credit[1])}</p></header>'
             f'<section class="wrap" aria-label="The chart"><div class="sheet" role="img" aria-label="{html.escape(alt)} The packages and their models are listed below.">{draw(D, True).svg(" class=\"w\"")}{draw(D, False).svg(" class=\"n\"")}</div><ul class="keys">{keys}</ul><p class="how">{esc(READ)}</p></section>'
             f'<section class="wrap notes" aria-label="Notes">' + "".join(f"<div><h2>{h}</h2><p>{link(t)}</p></div>" for h, t in notes) + "</section>"
             f'<section class="wrap recs" aria-label="The records"><h2>The {N["all"]["n"]} packages, one by one</h2><p>Open a row for every model that the package asked for.</p>{"".join(rec(p) for p in order("A"))}'

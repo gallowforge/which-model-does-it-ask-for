@@ -10,7 +10,7 @@ def social(D):
     N, c, M = D["numbers"], Canvas(1200, "print"), 56; c.h = 630
     c.rect(0, 0, 1200, 630, "surface"); c.text(M, 108, W.TITLE, 66, 600)
     n = c.text(M, 236, str(N["all"]["k"]), 104, 600, "alert")
-    c.text(M + n + 22, 188, f'of {N["all"]["n"]} popular Python packages ask, in their own', 32, 600); c.text(M + n + 22, 230, f'example, for a model that is gone or about to stop', 32, 600)
+    c.text(M + n + 22, 188, f'of the {N["all"]["n"]} packages that sent a model’s name ask for one', 32, 600); c.text(M + n + 22, 230, f'that is gone or about to stop. {N["a"]} were tried.', 32, 600)
     kinds = ["gone"] * N["gone"] + ["stops"] * N["stops"] + ["other"] * N["other"]; per = 16; gap = 9; s = (1200 - 2 * M - gap * (per - 1)) / per
     for i, k in enumerate(kinds): square(c, M + i % per * (s + gap), 276 + i // per * (s + gap), s, k)
     y = 276 + 2 * (s + gap) + 36; x = M
